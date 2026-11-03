@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D008,"Star Health Insurance: Aapki policy SH-492019 ka renewal due date 05-Nov hai. Lapse hone se pehle premium Rs 8,940 pay karein. Policy details ke liye official app ya branch visit karein.",genuine,hinglish,insurance_premium_reminder,0,hard,0,synthetic-ai-dev-draft,,Legitimate policy renewal reminder containing lapse threat language similar to scam pressure tactics.
+D038,बजाज आलियांज: मोटर बीमा पॉलिसी BA-49201820 नवीनीकरण तिथि 08-नवंबर। समय पर प्रीमियम भरें अन्यथा पॉलिसी लैप्स होगी। शाखा या आधिकारिक ऐप से नवीनीकरण करें।,genuine,hi,insurance_premium_reminder,0,hard,0,synthetic-ai-dev-draft,,Genuine motor insurance renewal with lapse warning; contains expire-like and lapse language.

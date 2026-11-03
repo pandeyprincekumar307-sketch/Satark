@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D002,Your one-time password for Canara Bank net banking login is 581029. Valid for 3 minutes only. Caution: Bank staff will never ask for this code on phone or email.,genuine,en,bank_otp,0,hard,0,synthetic-ai-dev-draft,,Legitimate bank login OTP with anti-fraud advisory; contains trigger words OTP and time-limited validity.
+D022,"सेंट्रल बैंक ऑफ इंडिया: इंटरनेट बैंकिंग में लाभार्थी जोड़ने हेतु आपका सत्यापन कोड 301829 है। यह कोड 5 मिनट तक मान्य है। बैंक कभी फोन पर कोड नहीं पूछता, अनधिकृत प्रयास पर तुरंत नेटबैंकिंग ब्लॉक करें।",genuine,hi,bank_otp,0,hard,0,synthetic-ai-dev-draft,,Authentic Hindi bank OTP with fraud prevention warning; contains trigger words block and verification code.

@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D034,स्विगी: लॉगिन सत्यापन कोड 492018 है। 5 मिनट में समाप्त होगा। यदि आपने अनुरोध नहीं किया तो तुरंत पासवर्ड बदलें।,genuine,hi,otp_for_login_other_app,0,hard,0,synthetic-ai-dev-draft,,Legitimate Swiggy login code with expiry warning; contains verification code and expire triggers.
+D048,Your Zomato login verification code is 829401. Expires in 5 minutes. If you did not request this someone may be trying to access your account. Change your password.,genuine,en,otp_for_login_other_app,0,hard,0,synthetic-ai-dev-draft,,Legitimate Zomato login code with suspicious-activity warning; contains verification code and expire.

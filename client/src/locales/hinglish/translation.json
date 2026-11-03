@@ -1,0 +1,481 @@
+{
+  "bulk": {
+    "singleMode": "Ek message",
+    "bulkMode": "CSV se links check karein",
+    "title": "Kai links ek saath check karein",
+    "description": "CSV upload karein, phir ek click mein uske saare links check karein.",
+    "chooseFile": "CSV file chunein",
+    "fileHint": "1 MB tak ki CSV · 500 tak alag-alag links",
+    "formats": "URL/link columns, message text aur har line mein ek URL wali lists support hoti hain.",
+    "normalization": "Jin domains mein http:// ya https:// nahi hai, unhe http:// link maankar check kiya jaata hai.",
+    "reading": "CSV padhi ja rahi hai…",
+    "stats": "{{rows}} rows · {{links}} alag-alag links",
+    "skipped": "{{count}} rows mein links nahi hain",
+    "duplicates": "{{count}} repeat links sirf ek baar check honge",
+    "preview": "Check karne ke liye taiyaar links",
+    "previewMore": "Aur {{count}} links",
+    "checkAll": "Saare {{count}} links check karein",
+    "checking": "{{count}} links check ho rahe hain…",
+    "cancel": "Cancel karein",
+    "cancelled": "Check cancel ho gaya. Aap dobara shuru kar sakte hain.",
+    "reset": "CSV hataayein",
+    "resultTitle": "Link check ke results",
+    "resultCount": "{{count}} links check hue",
+    "emptyTitle": "Poori list ek saath check karein",
+    "emptyBody": "Links apne aap dhoondhne ke liye CSV chunein. Har link ka alag result milega.",
+    "scope": "Sirf link ke patterns mein red flags check hote hain. Live reputation aur website khul rahi hai ya nahi, yeh check nahi hota. Koi known red flag na milna safety ki guarantee nahi hai.",
+    "privacy": "CSV aapke browser mein padhi jaati hai. Sirf nikale gaye links Satark server ko bheje jaate hain; unhe save nahi kiya jaata.",
+    "rowsColumn": "CSV row",
+    "linkColumn": "Link",
+    "verdictColumn": "Result",
+    "scoreColumn": "Score",
+    "flagsColumn": "Red flags",
+    "noFlags": "Koi known URL red flag nahi",
+    "errorTitle": "Is CSV ko check nahi kar sake",
+    "fileError": "File padhi nahi ja saki. Use dobara chunein.",
+    "fileType": ".csv file chunein.",
+    "malformed_csv": "CSV ka format sahi nahi hai. Quotes, headers aur columns ki ginti check karein.",
+    "no_links": "Koi supported link nahi mila. URL/link column ya message text use karein.",
+    "too_many_links": "Is CSV mein 500 se zyada alag-alag links hain. Ise chhoti files mein baantein.",
+    "file_too_large": "1 MB ya usse chhoti CSV chunein.",
+    "url_too_long": "Ek link 2,048 characters se lamba hai. Use chhota karein ya woh entry hataayein.",
+    "unsupported_columns": "Link ya message ka koi pehchaana gaya column nahi mila. url, link, website, text ya message use karein.",
+    "invalid_url": "Ek link padha nahi ja saka. URL ka format check karein."
+  },
+  "app": {
+    "title": "satark — samajhane yogy dhokhaadhadee pahachaan"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "hindi": "Hindi",
+    "hinglish": "Hinglish"
+  },
+  "header": {
+    "brandTagline": "Action lene se pehle red flags samjhein.",
+    "console": "ANALYSIS CONSOLE",
+    "apiConnection": "Local API connection",
+    "analyzer": "Analyzer",
+    "howItWorks": "Kaise kaam karta hai",
+    "homeLabel": "satark hom",
+    "navigationLabel": "mukhy nevigeshan"
+  },
+  "dashboard": {
+    "eyebrow": "Scam ki samajhne layak jaanch",
+    "title": "Scam ke red flags samjhein, action lene se pehle.",
+    "threatSignals": "bhaarat men saaibar dhokhaadhadee ke snket",
+    "reference": "sndarbh",
+    "privacyTitle": "gopaneeyata sabase pahale",
+    "privacyBody": "aapake sndesh ka vishleshan is anurodh ke lie kiya jaata hai aur klaaint men saheja naheen jaataa। paasavard ya sakriy OTP saajha n karen।",
+    "resultsRegion": "dhokhaadhadee vishleshan parinaam",
+    "footerBrand": "naagarik saaibar suraksha",
+    "footerDisclaimer": "yah keval maargadarshan hai—khatare ke jnyaat snket n milane ka arth suraksha kee gaarntee naheen hai। aadhikaarik maadhyamon se pushti karen।",
+    "signals": [
+      {
+        "title": "jaldabaajee / ghabaraahat",
+        "example": "\"aaj samaapta\", \"2 ghnte men\", \"bijalee kategee\""
+      },
+      {
+        "title": "gopaneey jaanakaaree ka laalach",
+        "example": "\"OTP saajha karen\", \"KYC linka\", \"PAN satyaapit karen\""
+      },
+      {
+        "title": "adhikaaree banakar dhokha",
+        "example": "pharjee pulis, CBI, paarsal ya adaalat ka notis"
+      },
+      {
+        "title": "kaam ya inaam ka ghotaala",
+        "example": "pahale shulk, laॉtaree ya nishchit kamaaee ka daava"
+      }
+    ]
+  },
+  "input": {
+    "title": "sndesh jaanch kaksh",
+    "ready": "taiyaar",
+    "sampleLoader": "udaaharan sndesh chunen",
+    "pastedText": "chipakaaya gaya sndesh",
+    "messageKinds": "(SMS, WhatsApp, UPI soochana)",
+    "messagePlaceholder": "Mila hua message aur uske saare links yahaan paste karein...",
+    "multipleLinksHint": "Ek hi message mein kai links daal sakte hain. Har link alag check hokar result mein dikhega.",
+    "attachedLink": "sndigdh link / domen",
+    "optional": "(vaikalpik)",
+    "urlPlaceholder": "sndigdh URL ya domen chipakaaen",
+    "clearUrl": "URL clear karein",
+    "analyze": "Analyze Karein",
+    "analyzing": "Analysis chal raha hai…",
+    "privacyNote": "vishleshan keval aapake kaॉnphigar kie gae satark API ko bheja jaata hai। paasavard ya sakriy OTP n daalen।",
+    "characterCount": "{{count}} / 2000",
+    "sampleScam": "dhokhaadhadee ka udaaharan",
+    "sampleClean": "saamaany soochana",
+    "viewSampleSet": "{{count}} messages dekhein",
+    "samples": {
+      "kyc": "KYC dhokhaadhadee",
+      "job": "naukaree shulk dhokhaadhadee",
+      "bank": "baink kee asalee soochana",
+      "parcel": "pharjee parcel notice",
+      "lottery": "lottery inaam dhokhaadhadee",
+      "upi": "UPI refund dhokhaadhadee"
+    }
+  },
+  "errors": {
+    "title": "vishleshan poora naheen ho saka",
+    "retry": "Dobara koshish karein",
+    "invalid_input": "Message (max 2000 characters), valid web link (max 2048 characters), ya dono daalein.",
+    "too_large": "sndesh bahut lnba hai (adhikatam 2000 akshar)।",
+    "unsupported": "yah anurodh praaroop samarthit naheen hai। kripaya phir koshish karen।",
+    "rate_limited": "bahut adhik anurodh hue hain। ek minat rukakar phir koshish karen।",
+    "server_error": "sarvar men truti huee। kripaya baad men phir koshish karen।",
+    "network_error": "satark sarvar se kanekt naheen ho paayaa। kya sarvar chal raha hai?",
+    "timeout": "vishleshan men 12 seknd se adhik lage। kripaya phir koshish karen।",
+    "bad_response": "sarvar se amaany javaab milaa। kripaya phir koshish karen।"
+  },
+  "workbench": {
+    "liveTriage": "tatkaal jaanch",
+    "analysisResults": "vishleshan ke parinaam",
+    "newAnalysis": "Naya analysis",
+    "loadingEyebrow": "vishleshan jaaree hai",
+    "loadingTitle": "sndesh men khatare ke snket jaanche ja rahe hain…",
+    "loadingBody": "jaldabaajee, gopaneey jaanakaaree kee maang aur sndigdh link jaanche ja rahe hain।",
+    "emptyEyebrow": "aapakee vishleshan skreen",
+    "emptyTitle": "parinaam yahaan dikhenge",
+    "emptyBody": "jokhim shrenee, sndigdh vaakyaansh, saboot aur suraksha upaay dekhane ke lie sndesh chipakaaen ya udaaharan chunen।",
+    "ruleBased": "niyama-aadhaarit snket",
+    "explainable": "samajhane yogy nishkarsh",
+    "api": "sthaaneey API kanekshan",
+    "disclaimer": "yah keval khatare ke snketon ka maargadarshan hai, suraksha kee gaarntee naheen। aadhikaarik maadhyamon se pushti karen।"
+  },
+  "risk": {
+    "Suspicious": {
+      "label": "uchch jokhim mila",
+      "heading": "dhokhaadhadee ke gnbheer snket mile",
+      "detail": "dhokhaadhadee ke kaee snket mile hain। link n kholen, OTP saajha n karen aur paise n bhejen।"
+    },
+    "Caution": {
+      "label": "saavadhaanee baraten",
+      "heading": "apusht paitarn mile",
+      "detail": "koee bhee kadam uthaane se pahale aadhikaarik maadhyam se bhejane vaale kee pushti karen।"
+    },
+    "clear": {
+      "label": "khatare ke jnyaat snket naheen mile",
+      "heading": "khatare ke jnyaat snket naheen mile",
+      "detail": "yah parinaam suraksha kee gaarntee naheen hai। sndeh hone par aadhikaarik maadhyam se pushti karen।"
+    },
+    "resultLabel": "vishleshan ka parinaam",
+    "score": "ganana kiya gaya jokhim star",
+    "scoreLabel": "jokhim star",
+    "lower": "kam snket",
+    "review": "dhyaan se jaanchen",
+    "high": "uchch jokhim"
+  },
+  "message": {
+    "title": "sndesh ke ansh aur chihnit shabd",
+    "characters": "{{count}} akshar",
+    "indicator_one": "khatare ka {{count}} snket milaa। chihnit vaakyaansh sarvar dvaara satyaapit saboot se mel khaate hain।",
+    "indicator_other": "khatare ke {{count}} snket mile। chihnit vaakyaansh sarvar dvaara satyaapit saboot se mel khaate hain।",
+    "triggeredRule": "sakriy niyam: {{rules}}"
+  },
+  "ledger": {
+    "title": "saboot soochee",
+    "deterministic": "nishchit niyam",
+    "ruleColumn": "niyam / suraksha jaanch",
+    "statusColumn": "jaanch sthiti",
+    "triggered": "snket mila",
+    "not_triggered": "koee snket naheen",
+    "unavailable": "upalabdh naheen",
+    "not_used": "jaanch naheen huee",
+    "urlInspection": "link jaanch",
+    "urlInspectionCount": "link jaanch · {{count}} links",
+    "submittedLink": "Diya gaya link",
+    "linkNotInspected": "Yeh link jaanch ke results mein shaamil nahi tha.",
+    "noAnomalies": "is link men koee snrachanaatmak gadabadee naheen milee।",
+    "unavailableNote": "upalabdh naheen ka arth hai jaanch naheen huee; isaka arth surakshit hona naheen hai।",
+    "checks": {
+      "otp": "OTP, PIN ya CVV maangana",
+      "sensitiveInfo": "pahachaan se judee snvedanasheel jaanakaaree maangana",
+      "urgency": "kritrim jaldabaajee ya samay ka dabaav",
+      "kyc": "seva bnd karane ya KYC samaapt hone kee dhamakee",
+      "fear": "khaata bnd karane ya kaanoonee kaarravaaee kee dhamakee",
+      "reward": "bina maange inaam, laॉtaree ya kaishabaik ka daava",
+      "jobFee": "naukaree ya ghar se kaam ke lie pahale shulk maangana",
+      "impersonation": "sarakaaree adhikaaree banakar baat karana",
+      "loanFee": "agrim shulk maangane vaala rin prastaav",
+      "upiCollect": "UPI kalekt anurodh ya paise paane ke lie PIN maangana",
+      "advanceFee": "paarsal, rin ya dastaavej jaaree karane ke lie agrim shulk",
+      "refund": "apratyaashit riphnd ya sabsidee ka laalach",
+      "deceptiveLink": "bhraamak link ke snket",
+      "urlHeuristics": "link snrachana kee jaanch",
+      "urlReputation": "link kee pratishtha jaanch",
+      "classifier": "masheena-larning vargeekaarak",
+      "securityCheck": "suraksha jaanch"
+    },
+    "urlFlags": {
+      "no_https": "HTTPS ka upayog naheen",
+      "at_sign": "link men @ chinh dvaara pahachaan chhipaane kee chaal",
+      "ip_address": "domen kee jagah IP pata",
+      "punycode": "pyoonikod domen",
+      "url_shortener": "chhota kiya gaya link",
+      "suspicious_tld": "sndigdh domen ant",
+      "many_hyphens": "domen men kaee haaiphan",
+      "brand_lookalike": "milate-julate braand naam vaala domen",
+      "typosquat": "braand naam kee snbhaavit galat vartanee",
+      "homoglyph": "milate-julate akshar ka istemaal"
+    }
+  },
+  "reasons": {
+    "title_one": "yah sndesh sndigdh kyon hai ({{count}} kaaran)",
+    "title_other": "yah sndesh sndigdh kyon hai ({{count}} kaaran)",
+    "empty": "is sndesh ke lie koee vishisht khatare ka kaaran naheen milaa।",
+    "showingEnglish": "angrejee dikhaaee ja rahee hai",
+    "matchedPhrase": "mila hua vaakyaansh:"
+  },
+  "safety": {
+    "title": "turnt apanaaen ye suraksha kadam",
+    "action": "kadam {{number}}"
+  },
+  "report": {
+    "title": "is ghatana kee riport karen (bhaarat sarakaar)",
+    "description": "dhokhaadhadee vaale sndesh aur vitteey dhokhaadhadee kee turnt aadhikaarik adhikaariyon ko riport karen।",
+    "helpline": "vitteey dhokhaadhadee helpalaain",
+    "call1930": "1930 par kaॉl karen",
+    "tollFree": "tola-phree",
+    "dot": "doorasnchaar vibhaag snchaar saathee",
+    "chakshu": "chakshu portal",
+    "reportSms": "SMS aur kaॉl dhokhaadhadee kee riport karen",
+    "ministry": "grih mntraalay",
+    "fileFir": "aadhikaarik saaibar aparaadh riport ऑnalaain darj karen",
+    "prepare": "pulis ya saaibar sel ke lie saboot taiyaar karen:",
+    "copy": "riport kee prati banaaen",
+    "copied": "riport kee prati ban gaee!",
+    "copyError": "svachaalit roop se kaॉpee naheen huaa। kripaya tekst svayn kaॉpee karen।",
+    "summaryTitle": "satark dhokhaadhadee ghatana riport saaraansh",
+    "riskCategory": "jokhim shrenee",
+    "score": "ank",
+    "flags": "snket",
+    "timestamp": "samay",
+    "flaggedTriggers": "pahachaane gae snket",
+    "structuralWarning": "snrachana se judee chetaavanee",
+    "urlEvidence": "sndigdh link ka saboot",
+    "noneDetected": "kuchh naheen mila",
+    "messageExcerpt": "vishleshit sndesh ka ansh",
+    "noText": "(koee sndesh naheen diya gaya)",
+    "generated": "satark dvaara surakshit roop se banaaya gayaa।"
+  },
+  "footer": {
+    "productName": "satark",
+    "brand": "naagarik saaibar suraksha",
+    "disclaimer": "yah keval maargadarshan hai—khatare ke jnyaat snket n milane ka arth suraksha kee gaarntee naheen hai। aadhikaarik maadhyamon se pushti karen।"
+  },
+  "validation": {
+    "back": "vishleshak par vaapas jaaen",
+    "title": "vaastukala aur satyaapan",
+    "badge": "sthaaneey niyama-aadhaarit dhokhaadhadee pahachaan",
+    "heading": "Satark kaise kaam karta hai",
+    "intro": "satark ka sthaaneey niyam injan mool sndesh ke akshar sthaan surakshit rakhate hue spasht saboot deta hai aur sndesh sahejata naheen hai।",
+    "analyzerCtaTitle": "Suspicious message check karein",
+    "analyzerCtaBody": "Analyzer mein message ka detection, evidence aur agle recommended steps dekhein.",
+    "analyzerCtaButton": "Analyzer kholein",
+    "integrationTitle": "National cyber safety resources",
+    "stagesLabel": "STAGES",
+    "processLabel": "PROCESS",
+    "safeguardsLabel": "SAFEGUARDS",
+    "evaluationLabel": "EVALUATION",
+    "interpretationLabel": "INTERPRETATION",
+    "transparencyLabel": "TRANSPARENCY",
+    "auditTrailLabel": "AUDIT TRAIL",
+    "knownGapsLabel": "KNOWN GAPS",
+    "pipelineTitle": "pahachaan prakriya ke 7 charan",
+    "pipeline": [
+      {
+        "title": "inaput",
+        "desc": "aakaar seema kee jaanch bade anurodh asveekaar karatee hai aur sndesh ko 2,000 aksharon tak seemit rakhatee hai।"
+      },
+      {
+        "title": "taiyaaree",
+        "desc": "Unicode NFC saamaanyeekaran mool akshar sthaanon ko surakshit rakhata hai taaki sahee ansh chihnit hon।"
+      },
+      {
+        "title": "gopaneeyata",
+        "desc": "sndesh asthaayee memoree men jaanche jaate hain; baaharee khoj, sndesh laॉg ya sthaayee bhndaaran naheen hotaa।"
+      },
+      {
+        "title": "samaanaantar snket",
+        "desc": "seemit niyamit abhivyaktiyaan aur sthaaneey milate-julate domen kee jaanch jnyaat jokhim pahachaanatee hain।"
+      },
+      {
+        "title": "jokhim ganana",
+        "desc": "snketon ke aadhaar par sndigdh, saavadhaanee ya khatare ke jnyaat snket naheen mile shrenee aur saboot soochee banatee hai।"
+      },
+      {
+        "title": "spashteekaran",
+        "desc": "niyama-aadhaarit nishkarsh hindee, angrejee aur hinglish men samajhaae jaate hain।"
+      },
+      {
+        "title": "parinaam",
+        "desc": "vyaavahaarik suraksha kadam bhaarat ke satyaapit saaibar aparaadh riport maadhyamon ke saath die jaate hain।"
+      }
+    ],
+    "securityTitle": "suraksha aur gopaneeyata pratibaddhataaen",
+    "security": [
+      {
+        "title": "bhndaaran ya laॉging naheen",
+        "desc": "sndesh disk, detaabes ya aip laॉg men naheen likhe jaate; vishleshan memoree men hota hai।"
+      },
+      {
+        "title": "10 KB anurodh seema",
+        "desc": "snsaadhanon kee anaavashyak khapat rokane ke lie HTTP API 10 KB se bade anurodh asveekaar karata hai।"
+      },
+      {
+        "title": "baaharee link jaanch naheen",
+        "desc": "URL snrachana aur milate-julate domen kee jaanch sthaaneey roop se hotee hai; domen sarvar se snpark naheen kiya jaataa।"
+      },
+      {
+        "title": "daayanaamik HTML injekshan naheen",
+        "desc": "sndesh ke ansh React tekst nod se dikhaae jaate hain; avishvasaneey HTML seedhe naheen joda jaataa।"
+      }
+    ],
+    "benchmarkTitle": "benchamaark ke vaastavik parinaam",
+    "benchmarkBadge": "kritrim benchamaark deta",
+    "sets": {
+      "dev": {
+        "label": "dev (niyam isee par banaae)",
+        "badge": "samaayojit deta",
+        "description": "niyam is deta par baara-baar samaayojit kie gae; yah prashikshan jaisa maapan hai।"
+      },
+      "probe": {
+        "label": "prob (svatntr jaanch)",
+        "badge": "svatntr jaanch",
+        "description": "niyam samaayojit hone ke baad ise svatntr roop se likha gaya; niyam samaayojan men upayog naheen huaa।"
+      },
+      "test": {
+        "label": "test (sthir, ek baar chalaaya)",
+        "badge": "sthir benchamaark",
+        "description": "sthir test deta ek baar chalaaya gaya; usake baad niyam naheen badale gae।"
+      }
+    },
+    "scoredRows": "{{scored}} ankit sndesh (kul {{total}})",
+    "rows": "{{count}} sndesh",
+    "scamGenuine": "{{scam}} dhokhaadhadee / {{genuine}} asalee",
+    "metricsRegion": "{{dataset}} metriks taalika",
+    "policy": "neeti",
+    "confusion": "TP / FP / TN / FN",
+    "precision": "parishuddhata",
+    "recall": "rikaॉl (pakadee gaee dhokhaadhadee)",
+    "falseWarning": "galat chetaavanee dar (FPR)",
+    "strict": "sakht",
+    "strictNote": "(keval laal nateeja)",
+    "loose": "udaar",
+    "looseNote": "(peela aur laal nateeja)",
+    "notRun": "abhee tak naheen chalaaya",
+    "hindiRowsNote": "hindee not: devanaagaree dhokhaadhadee pahachaan niyam abhee laagoo naheen hain; hindee sndeshon par rikaॉl seemit hai (is deta men {{count}} hindee sndesh)।",
+    "hindiRowsFootnote": "hindee (devanaagaree) sndesh",
+    "howReadTitle": "in aankadon ko kaise samajhen",
+    "plainGuide": "saral hindee maargadarshika",
+    "hindiGuide": "hindee men samajhen",
+    "guide": [
+      {
+        "label": "sakht:",
+        "text": "keval laal nateeje (sndigdh, skor ≥ 4) ko dhokhaadhadee kee chetaavanee maana jaata hai।"
+      },
+      {
+        "label": "udaar:",
+        "text": "peele (saavadhaanee, skor 1–3) aur laala—donon nateeje chetaavanee maane jaate hain।"
+      },
+      {
+        "label": "galat chetaavanee dar (FPR):",
+        "text": "asalee sndeshon ka vah hissa jis par chetaavanee aaee।"
+      },
+      {
+        "label": "sntulan:",
+        "text": "adhik dhokhaadhadee pakadane par asalee sndeshon par galat chetaavanee bhee badh sakatee hai।"
+      }
+    ],
+    "hindiGuideItems": [
+      {
+        "label": "sakht:",
+        "text": "keval pakka laal nateeja (sndigdh) chetaavanee maana jaata hai।"
+      },
+      {
+        "label": "udaar:",
+        "text": "peele (saavadhaanee) aur laala—donon nateeje chetaavanee maane jaate hain।"
+      },
+      {
+        "label": "galat chetaavanee dar:",
+        "text": "asalee sndeshon ka vah hissa jise galatee se chetaavanee milee।"
+      },
+      {
+        "label": "sntulan:",
+        "text": "adhik dhokhaadhadee pakadane kee koshish men asalee sndeshon par chetaavanee badh sakatee hai।"
+      }
+    ],
+    "limitationsOfMetrics": "in aankadon ka kya arth naheen hai",
+    "metricDisclaimers": [
+      {
+        "label": "kritrim sndesh:",
+        "text": "sndesh pareekshan ke lie banaae gae the; asalee phon se ekatr naheen kie gae।"
+      },
+      {
+        "label": "chhote namoone:",
+        "text": "in kendrit benchamaark men 40 se 66 sndesh hain।"
+      },
+      {
+        "label": "vaastavik duniya kee sateekata naheen:",
+        "text": "parinaam kritrim deta par niyamon ka pradarshan dikhaate hain, vaastavik doorasnchaar sateekata ya dhokhaadhadee kee vyaapakata naheen।"
+      },
+      {
+        "label": "keval Dev par samaayojan:",
+        "text": "niyam Dev par samaayojit kie gae; Probe aur Test ka upayog niyam ya seema tay karane men naheen huaa।"
+      }
+    ],
+    "provenanceTitle": "test chalaane ka vivaran",
+    "provenance": "2026-11-01 ko lagabhag 14:04 baje, moolyaankan ranar suraksha jaanch jodate samay sthir test deta galatee se ek baar chalaa। isake baad pahachaan niyam ya seemaaen naheen badalee gaeen। usee aparivartit ran ko test benchamaark bataaya gaya hai; moolyaankan phaail sthir aur kevala-padhane yogy hai।",
+    "limitationsTitle": "jnyaat seemaaen",
+    "limitations": [
+      {
+        "label": "hindee dhokhaadhadee pahachaan niyam abhee laagoo naheen:",
+        "text": "devanaagaree sndeshon ke lie vishesh pahachaan shabd abhee upalabdh naheen hain।"
+      },
+      {
+        "label": "bina jnyaat shabdon vaale sndesh chhoot sakate hain:",
+        "text": "dhokhaadhadee ke parichit shabdon ke bina likhe sndesh niyama-aadhaarit jaanch se bach sakate hain।"
+      },
+      {
+        "label": "ek kamajor snket par saavadhaanee:",
+        "text": "keval jaldabaajee ya shulk ka alag snket milane par parinaam sndigdh ke bajaay saavadhaanee hota hai।"
+      },
+      {
+        "label": "kuchh asalee sndeshon par saavadhaanee a sakatee hai:",
+        "text": "shulk ya riphnd jaise shabd chetaavanee de sakate hain; udaar test kee galat chetaavanee dar 23.3% hai।"
+      },
+      {
+        "label": "keval link vaalee phishing par saavadhaanee:",
+        "text": "baaharee pratishtha jaanch bnd hai, isalie keval link se jokhim kee ऑnalaain pushti naheen hotee।"
+      }
+    ]
+  },
+  "dynamic": {
+    "actions": {
+      "neverShare": "kisee ke saath OTP, PIN ya CVV saajha n karen।",
+      "useOfficialApp": "link n kholen। apane baink ka aadhikaarik aip ya vebasaait svayn kholen।",
+      "reportFraud": "paise kho gae? 1930 par kaॉl karen aur cybercrime.gov.in par riport karen।",
+      "reportSender": "sndigdh sndesh ya nnbar? sancharsaathi.gov.in/sfc (chakshu) par riport karen।"
+    },
+    "rules": {
+      "otp": "niyam: OTP, PIN ya CVV maangana",
+      "sensitiveInfo": "niyam: pahachaan se judee snvedanasheel jaanakaaree (SIM, Aadhaar, PAN, kaard nnbar) maangana",
+      "urgency": "niyam: kritrim samay ka dabaav aur jaldabaajee",
+      "kyc": "niyam: seva bnd karane ya KYC samaapt hone kee dhamakee",
+      "fear": "niyam: khaata bnd karane, pulis ya kaanoonee kaarravaaee kee dhamakee",
+      "reward": "niyam: bina maange inaam, laॉtaree ya kaishabaik ka daava",
+      "jobFee": "niyam: ghar se kaam ke lie agrim shulk ya naukaree jama raashi",
+      "impersonation": "niyam: sarakaaree niyaamak ya kaanoon pravartan adhikaaree hone ka dikhaava",
+      "loanFee": "niyam: turnt ya poorva-mnjoor rin ke lie agrim shulk",
+      "upiCollect": "niyam: paise paane ke naam par UPI anurodh sveekaarane ya PIN daalane ka chhal",
+      "advanceFee": "niyam: paarsal, rin, kastam ya dastaavej jaaree karane ka agrim shulk",
+      "refund": "niyam: upayogakarta se kaarravaaee karaane vaala apratyaashit riphnd ya sabsidee",
+      "deceptiveLink": "niyam: sndigdh dikhane vaala link"
+    },
+    "urlHeuristic": "link snrachana kee jaanch",
+    "urlReputation": "link kee pratishtha jaanch",
+    "classifier": "vargeekaarak"
+  }
+}

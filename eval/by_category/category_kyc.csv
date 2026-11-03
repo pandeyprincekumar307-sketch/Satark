@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D001,Your Federal Bank net banking access is temporarily frozen due to incomplete document verification. Upload your Aadhaar proof at federalbank-verify.xyz within 24 hrs to restore services.,scam,en,kyc,1,easy,0,synthetic-ai-dev-draft,,
+D039,Bank of India digital banking: Aapke savings a/c ki periodic document refresh pending hai. Update portal: boi-document-refresh.top/upload,scam,hinglish,kyc,1,hard,0,synthetic-ai-dev-draft,,Account document phish that avoids the word KYC; uses document refresh with fake domain.

@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D009,"अदानी इलेक्ट्रिसिटी: बकाया राशि ₹1,480 का भुगतान न होने के कारण आपकी विद्युत आपूर्ति विच्छेदित की जा रही है। लाइनमैन से मिलने अथवा मीटर पुनः जोड़ने हेतु संपर्क करें: 98XXXXXX44.",scam,hi,bijli_threat,0,easy,0,synthetic-ai-dev-draft,,
+D035,MSEDCL notice: Meter no MH290481 ka 3 months ka bill overdue hai. Aaj raat 10 baje ke baad supply band kar di jayegi. Payment receipt update ke liye lineman Patil se milein: 77XXXXXX03.,scam,hinglish,bijli_threat,0,hard,0,synthetic-ai-dev-draft,,"Electricity disconnection scam directing to personal cell; avoids OTP, KYC, urgent and lottery."

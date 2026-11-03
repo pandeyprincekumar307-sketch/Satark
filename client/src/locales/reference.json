@@ -1,0 +1,1827 @@
+[
+  [
+    "User Guide",
+    "उपयोगकर्ता मार्गदर्शिका",
+    "User Guide"
+  ],
+  [
+    "Paste link e.g. http://sbi-kyc-update-portal.xyz",
+    "लिंक पेस्ट करें, जैसे http://sbi-kyc-update-portal.xyz",
+    "Link paste karein, jaise http://sbi-kyc-update-portal.xyz"
+  ],
+  [
+    "SATARK FORENSIC AUDIT REPORT",
+    "सतर्क साक्ष्य जाँच रिपोर्ट",
+    "SATARK EVIDENCE JAANCH REPORT"
+  ],
+  [
+    "SATARK EVIDENCE TEMPLATE",
+    "सतर्क साक्ष्य नमूना",
+    "SATARK EVIDENCE TEMPLATE"
+  ],
+  [
+    "Timestamp",
+    "समय",
+    "Samay"
+  ],
+  [
+    "Verdict",
+    "परिणाम",
+    "Result"
+  ],
+  [
+    "Risk Score",
+    "खतरे का स्कोर",
+    "Khatre Ka Score"
+  ],
+  [
+    "Target URL",
+    "जाँचा गया URL",
+    "Check Kiya URL"
+  ],
+  [
+    "Message",
+    "संदेश",
+    "Message"
+  ],
+  [
+    "Triggered indicators",
+    "मिले संकेत",
+    "Mile Sanket"
+  ],
+  [
+    "Evidence ledger",
+    "साक्ष्य सूची",
+    "Evidence List"
+  ],
+  [
+    "None",
+    "कोई नहीं",
+    "Koi Nahi"
+  ],
+  [
+    "Preserve sender, timestamp, transaction references, and screenshots.",
+    "भेजने वाले का विवरण, समय, लेन-देन के संदर्भ और स्क्रीनशॉट सुरक्षित रखें।",
+    "Sender details, time, transaction references aur screenshots sambhaal kar rakhein."
+  ],
+  [
+    "Analyzer",
+    "विश्लेषक",
+    "Analyzer"
+  ],
+  [
+    "Civic Core",
+    "नागरिक सुरक्षा",
+    "Nagrik Suraksha"
+  ],
+  [
+    "Explainable Civic Scam Detection & URL Analyzer",
+    "समझने योग्य धोखाधड़ी पहचान और URL विश्लेषक",
+    "Scam ki pehchaan aur URL ki jaanch"
+  ],
+  [
+    "Emergency 1930",
+    "आपातकालीन 1930",
+    "Emergency 1930"
+  ],
+  [
+    "100% In-Memory",
+    "100% मेमोरी में",
+    "100% Memory Mein"
+  ],
+  [
+    "Zero Cloud Egress",
+    "क्लाउड पर कोई डेटा नहीं",
+    "Cloud Par Koi Data Nahi"
+  ],
+  [
+    "ZERO CLOUD EGRESS",
+    "क्लाउड पर कोई डेटा नहीं",
+    "CLOUD PAR KOI DATA NAHI"
+  ],
+  [
+    "ENGINE: v2.14.0-OFFLINE",
+    "इंजन: v2.14.0-ऑफ़लाइन",
+    "ENGINE: v2.14.0-OFFLINE"
+  ],
+  [
+    "12 HEURISTIC RULES LOADED",
+    "12 पहचान नियम तैयार",
+    "12 PEHCHAAN NIYAM TAIYAR"
+  ],
+  [
+    "WASM CLIENT HEURISTICS ACTIVE",
+    "WASM पहचान नियम सक्रिय",
+    "WASM PEHCHAAN NIYAM ACTIVE"
+  ],
+  [
+    "PRIVACY AUDITED & COMPLIANT",
+    "गोपनीयता जाँची और सत्यापित",
+    "PRIVACY CHECKED AUR VERIFIED"
+  ],
+  [
+    "Suspicious Link & Message Intake",
+    "संदिग्ध लिंक और संदेश की जाँच",
+    "Shakki Link Aur Message Ki Jaanch"
+  ],
+  [
+    "Real-time local lexical & domain security analysis",
+    "संदेश के शब्दों और डोमेन की स्थानीय सुरक्षा जाँच",
+    "Message ke shabdon aur domain ki local security jaanch"
+  ],
+  [
+    "Offline Parser",
+    "ऑफ़लाइन जाँच",
+    "Offline Jaanch"
+  ],
+  [
+    "Target Link / Domain",
+    "जाँचने वाला लिंक / डोमेन",
+    "Jaanchne Wala Link / Domain"
+  ],
+  [
+    "NON-HTTPS",
+    "HTTPS नहीं",
+    "HTTPS NAHI"
+  ],
+  [
+    "Paste",
+    "पेस्ट करें",
+    "Paste Karein"
+  ],
+  [
+    "Accompanying Message / SMS / WhatsApp Context",
+    "संबंधित संदेश / SMS / WhatsApp विवरण",
+    "Saath Ka Message / SMS / WhatsApp Context"
+  ],
+  [
+    "Quick-Fill Indian Threat Presets",
+    "भारतीय धोखाधड़ी के तैयार उदाहरण",
+    "Bharatiya Scam Ke Taiyar Examples"
+  ],
+  [
+    "Click to evaluate",
+    "जाँचने के लिए चुनें",
+    "Jaanchne Ke Liye Chunein"
+  ],
+  [
+    "Power Cutoff Alert",
+    "बिजली काटने की चेतावनी",
+    "Bijli Kaatne Ki Dhamki"
+  ],
+  [
+    "Bank KYC Phishing",
+    "बैंक KYC की धोखाधड़ी",
+    "Bank KYC Ka Scam"
+  ],
+  [
+    "WFH Daily Task Deposit",
+    "घर से काम के लिए जमा राशि",
+    "Ghar Se Kaam Ke Liye Deposit"
+  ],
+  [
+    "Genuine NEFT Receipt",
+    "सामान्य NEFT रसीद",
+    "Asli NEFT Receipt"
+  ],
+  [
+    "Inspect Red Flags & URL Safety",
+    "खतरे के संकेत और URL की जाँच करें",
+    "Khatre Ke Sanket Aur URL Check Karein"
+  ],
+  [
+    "Deterministic Heuristic Evidence Ledger",
+    "नियम आधारित साक्ष्य सूची",
+    "Niyamon Par Aadharit Evidence List"
+  ],
+  [
+    "12 Rules Evaluated",
+    "12 नियम जाँचे गए",
+    "12 Niyam Check Hue"
+  ],
+  [
+    "HR-01: Financial Urgency Trigger ('today', 'immediately')",
+    "HR-01: पैसों के लिए जल्दबाज़ी ('today', 'immediately')",
+    "HR-01: Paise Ke Liye Jaldbaazi ('today', 'immediately')"
+  ],
+  [
+    "HR-02: Credential / OTP Request in Unverified Channel",
+    "HR-02: असत्यापित माध्यम से पासवर्ड / OTP की माँग",
+    "HR-02: Bina Verification Password / OTP Ki Maang"
+  ],
+  [
+    "HR-04: Non-HTTPS Insecure Transport on Banking Context",
+    "HR-04: बैंकिंग में असुरक्षित HTTP लिंक",
+    "HR-04: Banking Mein Bina HTTPS Ka Link"
+  ],
+  [
+    "HR-08: Suspicious APK Download Extension (.apk / .app)",
+    "HR-08: संदिग्ध ऐप डाउनलोड (.apk / .app)",
+    "HR-08: Shakki App Download (.apk / .app)"
+  ],
+  [
+    "HR-11: Live Whois Domain Age (Zero-Cloud Sandbox Rule)",
+    "HR-11: डोमेन की उम्र की ऑनलाइन जाँच (क्लाउड बंद)",
+    "HR-11: Domain Ki Umar Ki Live Jaanch (Cloud Band)"
+  ],
+  [
+    "TRIGGERED",
+    "संकेत मिला",
+    "SANKET MILA"
+  ],
+  [
+    "NOT TRIGGERED",
+    "संकेत नहीं मिला",
+    "SANKET NAHI MILA"
+  ],
+  [
+    "UNAVAILABLE (OFFLINE)",
+    "अनुपलब्ध (ऑफ़लाइन)",
+    "UPLABDH NAHI (OFFLINE)"
+  ],
+  [
+    "Forensic Verdict Assessment",
+    "साक्ष्य आधारित जाँच परिणाम",
+    "Evidence Par Aadharit Result"
+  ],
+  [
+    "Severity: Critical",
+    "गंभीरता: अत्यंत गंभीर",
+    "Gambhirta: Bahut Zyada"
+  ],
+  [
+    "SUSPICIOUS",
+    "संदिग्ध",
+    "SHAKKI"
+  ],
+  [
+    "HIGH PROBABILITY OF CYBERCRIME / PHISHING",
+    "साइबर अपराध / फ़िशिंग के प्रबल संकेत",
+    "CYBERCRIME / PHISHING KE STRONG SANKET"
+  ],
+  [
+    "/ 12 FLAGS",
+    "/ 12 संकेत",
+    "/ 12 SANKET"
+  ],
+  [
+    "CRITICAL NOTICE:",
+    "ज़रूरी चेतावनी:",
+    "ZAROORI CHETAVANI:"
+  ],
+  [
+    "DO NOT CLICK LINK OR DISCLOSE CREDENTIALS. Impersonates State Bank of India with coercive account termination threats.",
+    "लिंक न खोलें और पासवर्ड या OTP न दें। संदेश SBI बनकर खाता बंद करने की धमकी देता है।",
+    "Link mat kholein aur password ya OTP na dein. Message SBI bankar account band karne ki dhamki deta hai."
+  ],
+  [
+    "Lexical Token Deconstruction",
+    "संदेश के शब्दों की जाँच",
+    "Message Ke Shabdon Ki Jaanch"
+  ],
+  [
+    "4 Vectors Flagged",
+    "खतरे के 4 संकेत मिले",
+    "Khatre Ke 4 Sanket Mile"
+  ],
+  [
+    "Offline Domain Forensics",
+    "डोमेन की ऑफ़लाइन जाँच",
+    "Domain Ki Offline Jaanch"
+  ],
+  [
+    "Missing HTTPS",
+    "HTTPS मौजूद नहीं",
+    "HTTPS Nahi Hai"
+  ],
+  [
+    "Cleartext HTTP protocol",
+    "बिना एन्क्रिप्शन का HTTP",
+    "Bina Encryption Ka HTTP"
+  ],
+  [
+    "Abusive TLD (.xyz)",
+    "दुरुपयोग वाला TLD (.xyz)",
+    "Risk Wala TLD (.xyz)"
+  ],
+  [
+    "High disposable fraud rate",
+    "अस्थायी धोखाधड़ी में अधिक उपयोग",
+    "Temporary Scam Mein Zyada Istemaal"
+  ],
+  [
+    "Multiple Hyphens (2+)",
+    "कई हाइफ़न (2+)",
+    "Kai Hyphens (2+)"
+  ],
+  [
+    "Obfuscated hostname",
+    "भ्रमित करने वाला डोमेन नाम",
+    "Bhramit Karne Wala Domain Naam"
+  ],
+  [
+    "Typo-squatting",
+    "मिलते-जुलते नाम से धोखा",
+    "Milte-Julte Naam Se Dhoka"
+  ],
+  [
+    "Impersonates verified bank",
+    "असली बैंक होने का दिखावा",
+    "Asli Bank Hone Ka Dikhawa"
+  ],
+  [
+    "Financial Fraud Underway?",
+    "क्या पैसों की धोखाधड़ी हुई है?",
+    "Kya Paiso Ka Fraud Hua Hai?"
+  ],
+  [
+    "DIAL 1930 CYBER HELPLINE",
+    "1930 साइबर हेल्पलाइन पर कॉल करें",
+    "1930 CYBER HELPLINE PAR CALL KAREIN"
+  ],
+  [
+    "Golden Hour: Call within 2 hrs to freeze funds via I4C.",
+    "ज़रूरी समय: I4C के माध्यम से रकम रोकने के लिए 2 घंटे के भीतर कॉल करें।",
+    "Zaroori waqt: I4C se rakam rokne ke liye 2 ghante ke andar call karein."
+  ],
+  [
+    "Call Now",
+    "अभी कॉल करें",
+    "Abhi Call Karein"
+  ],
+  [
+    "Report Chakshu",
+    "चक्षु पर रिपोर्ट करें",
+    "Chakshu Par Report Karein"
+  ],
+  [
+    "Copy FIR Dossier",
+    "FIR साक्ष्य कॉपी करें",
+    "FIR Evidence Copy Karein"
+  ],
+  [
+    "Zero-Execution Link Neutralizer",
+    "लिंक को बिना खोले निष्क्रिय करना",
+    "Link Ko Bina Khole Safe Text Banana"
+  ],
+  [
+    "All parsed URLs are permanently rendered as inert non-navigable tokens to prevent drive-by malicious downloads or automated APK drops.",
+    "सभी जाँचे गए URL ऐसे टेक्स्ट में दिखते हैं जिन्हें खोला नहीं जा सकता, ताकि अनचाहे ऐप या हानिकारक फ़ाइलें डाउनलोड न हों।",
+    "Sabhi checked URL aise text mein dikhte hain jinhe khola nahi ja sakta, taaki harmful files ya APK download na hon."
+  ],
+  [
+    "Standing Civic Classification Standards (3-Tier Protocol)",
+    "नागरिक सुरक्षा वर्गीकरण मानक (3 स्तर)",
+    "Nagrik Suraksha Classification (3 Levels)"
+  ],
+  [
+    "Deterministic heuristic thresholding based on citizen communication patterns",
+    "सामान्य संदेशों के पैटर्न पर आधारित नियम और सीमाएँ",
+    "Aam messages ke patterns par aadharit niyam aur limits"
+  ],
+  [
+    "Threshold Rulebook v2.4",
+    "सीमा नियमावली v2.4",
+    "Limit Rulebook v2.4"
+  ],
+  [
+    "Suspicious",
+    "संदिग्ध",
+    "Shakki"
+  ],
+  [
+    "Score ≥ 4 / 12",
+    "स्कोर ≥ 4 / 12",
+    "Score ≥ 4 / 12"
+  ],
+  [
+    "Explicit impersonation, payment gateways over unencrypted channels, panic-inducing ultimatums, or OTP requests. High financial hazard.",
+    "नकली पहचान, असुरक्षित भुगतान लिंक, डराने वाली धमकियाँ या OTP की माँग। पैसों के नुकसान का अधिक खतरा।",
+    "Nakli pehchaan, unsafe payment links, daraane wali dhamki ya OTP ki maang. Paise ke nuksaan ka zyada khatra."
+  ],
+  [
+    "Caution",
+    "सावधानी",
+    "Savdhani"
+  ],
+  [
+    "Score 1 – 3 / 12",
+    "स्कोर 1 – 3 / 12",
+    "Score 1 – 3 / 12"
+  ],
+  [
+    "Unregistered shorteners, mixed marketing coercion, or irregular domain composition. Proceed with caution; verify via official helpline.",
+    "अनजान छोटे लिंक, दबाव वाले प्रचार संदेश या असामान्य डोमेन। सावधानी रखें और आधिकारिक हेल्पलाइन से पुष्टि करें।",
+    "Anjaan short links, pressure wale marketing messages ya ajeeb domain. Savdhani rakhein aur official helpline se verify karein."
+  ],
+  [
+    "No Known Red Flags Found",
+    "कोई ज्ञात खतरे का संकेत नहीं मिला",
+    "Koi Jaana-Pehchana Khatra Nahi Mila"
+  ],
+  [
+    "Score 0 / 12",
+    "स्कोर 0 / 12",
+    "Score 0 / 12"
+  ],
+  [
+    "Standard structural markers align with typical communications.",
+    "संदेश का ढाँचा सामान्य सूचनाओं जैसा है।",
+    "Message ka format aam notifications jaisa hai."
+  ],
+  [
+    "Caveat: Unavailable evidence is never treated as a guarantee of absolute safety.",
+    "ध्यान दें: अनुपलब्ध साक्ष्य को पूरी सुरक्षा की गारंटी नहीं माना जाता।",
+    "Dhyan dein: Evidence na milna poori safety ki guarantee nahi hai."
+  ],
+  [
+    "Civic Console",
+    "नागरिक कंसोल",
+    "Nagrik Console"
+  ],
+  [
+    "Open-source analytical architecture built to protect citizens across Bharat. Pure deterministic parsing with transparent, human-explainable heuristics and zero cloud telemetry.",
+    "भारत के नागरिकों की सुरक्षा के लिए खुली विश्लेषण प्रणाली। स्पष्ट नियमों से जाँच, समझने योग्य कारण और कोई क्लाउड टेलीमेट्री नहीं।",
+    "Bharat ke nagrikon ki suraksha ke liye open-source system. Saaf niyamon se jaanch, samajhne layak reasons aur koi cloud telemetry nahi."
+  ],
+  [
+    "National Cyber Helpline:",
+    "राष्ट्रीय साइबर हेल्पलाइन:",
+    "National Cyber Helpline:"
+  ],
+  [
+    "Dial 1930 /",
+    "1930 पर कॉल करें /",
+    "1930 Par Call Karein /"
+  ],
+  [
+    "Mandatory Civic Disclaimer",
+    "ज़रूरी नागरिक सूचना",
+    "Zaroori Nagrik Soochna"
+  ],
+  [
+    "Red-flag guidance, not a guarantee of safety. Unavailable evidence is never treated as safe or negative. Always verify banking alerts directly via official bank branches or apps.",
+    "यह खतरे के संकेतों की जानकारी है, सुरक्षा की गारंटी नहीं। अनुपलब्ध साक्ष्य को सुरक्षित या नकारात्मक नहीं माना जाता। बैंक की शाखा या आधिकारिक ऐप से पुष्टि करें।",
+    "Yeh khatre ke sanketon ki jaankari hai, safety ki guarantee nahi. Evidence na milne ko safe nahi maana jaata. Bank ki branch ya official app se verify karein."
+  ],
+  [
+    "Forensic Development Unit",
+    "विश्लेषण विकास इकाई",
+    "Analysis Development Team"
+  ],
+  [
+    "Citizen Cyber Defense Initiative",
+    "नागरिक साइबर सुरक्षा पहल",
+    "Nagrik Cyber Suraksha Pehal"
+  ],
+  [
+    "System Nominal",
+    "सिस्टम सामान्य",
+    "System Normal"
+  ],
+  [
+    "Zero Data Retention Verified",
+    "डेटा न रखने की पुष्टि",
+    "Data Na Rakhne Ki Pushti"
+  ],
+  [
+    "Citizen Help",
+    "नागरिक सहायता",
+    "Nagrik Madad"
+  ],
+  [
+    "Scam Checker & Citizen Safety Guide",
+    "धोखाधड़ी जाँच और नागरिक सुरक्षा मार्गदर्शिका",
+    "Scam Checker Aur Nagrik Suraksha Guide"
+  ],
+  [
+    "100% On-Device",
+    "100% आपके डिवाइस पर",
+    "100% Aapke Device Par"
+  ],
+  [
+    "Zero Data Stored",
+    "कोई डेटा संग्रह नहीं",
+    "Koi Data Store Nahi"
+  ],
+  [
+    "PROTECTION ACTIVE",
+    "सुरक्षा सक्रिय",
+    "SURAKSHA ACTIVE"
+  ],
+  [
+    "CLIENT-SIDE PRIVACY VERIFIED",
+    "डिवाइस पर गोपनीयता सत्यापित",
+    "DEVICE PAR PRIVACY VERIFIED"
+  ],
+  [
+    "NO LOGIN OR APP REQUIRED",
+    "लॉगिन या ऐप की ज़रूरत नहीं",
+    "LOGIN YA APP KI ZAROORAT NAHI"
+  ],
+  [
+    "PUBLIC CIVIC UTILITY",
+    "सार्वजनिक नागरिक सेवा",
+    "PUBLIC NAGRIK SEVA"
+  ],
+  [
+    "FREE & OPEN ACCESS",
+    "निःशुल्क और सभी के लिए",
+    "FREE AUR SABKE LIYE"
+  ],
+  [
+    "Citizen Protection Manual",
+    "नागरिक सुरक्षा पुस्तिका",
+    "Nagrik Suraksha Manual"
+  ],
+  [
+    "SATARK GUIDE v2.0",
+    "सतर्क मार्गदर्शिका v2.0",
+    "SATARK GUIDE v2.0"
+  ],
+  [
+    "How Satark Protects You — Simple Citizen Guide",
+    "सतर्क आपकी सुरक्षा कैसे करता है — आसान मार्गदर्शिका",
+    "Satark Aapki Suraksha Kaise Karta Hai — Aasaan Guide"
+  ],
+  [
+    "A quick 3-step walkthrough on inspecting suspicious SMS, WhatsApp forwards, and banking alerts without risking your private data.",
+    "संदिग्ध SMS, WhatsApp संदेश और बैंकिंग अलर्ट जाँचने के 3 आसान चरण, आपकी निजी जानकारी को जोखिम में डाले बिना।",
+    "Shakki SMS, WhatsApp forwards aur banking alerts check karne ke 3 aasaan steps, private data ko risk mein daale bina."
+  ],
+  [
+    "100% Private (Runs on your device)",
+    "100% निजी (आपके डिवाइस पर चलता है)",
+    "100% Private (Aapke Device Par Chalta Hai)"
+  ],
+  [
+    "Instant Results in seconds",
+    "कुछ सेकंड में परिणाम",
+    "Kuch Seconds Mein Result"
+  ],
+  [
+    "Zero Cloud Storage",
+    "क्लाउड में कोई संग्रह नहीं",
+    "Cloud Mein Koi Storage Nahi"
+  ],
+  [
+    "Paste or Enter Suspect Content",
+    "संदिग्ध सामग्री पेस्ट करें या लिखें",
+    "Shakki Content Paste Karein Ya Likhein"
+  ],
+  [
+    "Copy suspicious text or links from SMS or WhatsApp directly into Satark",
+    "SMS या WhatsApp के संदिग्ध संदेश या लिंक सीधे सतर्क में कॉपी करें",
+    "SMS ya WhatsApp ka shakki message ya link seedha Satark mein copy karein"
+  ],
+  [
+    "Forensic Analyzer Input",
+    "विश्लेषक का इनपुट",
+    "Analyzer Ka Input"
+  ],
+  [
+    "Local Browser Memory Only",
+    "केवल ब्राउज़र की स्थानीय मेमोरी",
+    "Sirf Browser Ki Local Memory"
+  ],
+  [
+    "Suspicious Link (Optional)",
+    "संदिग्ध लिंक (वैकल्पिक)",
+    "Shakki Link (Optional)"
+  ],
+  [
+    "Never clicked or loaded",
+    "कभी खोला या लोड नहीं किया जाता",
+    "Kabhi Khola Ya Load Nahi Hota"
+  ],
+  [
+    "Message or Notice Text",
+    "संदेश या सूचना का टेक्स्ट",
+    "Message Ya Notice Ka Text"
+  ],
+  [
+    "One-Click Test Presets:",
+    "एक क्लिक में जाँच के उदाहरण:",
+    "Ek Click Mein Test Examples:"
+  ],
+  [
+    "Electricity Bill Cutoff",
+    "बिजली काटने की धमकी",
+    "Bijli Kaatne Ki Dhamki"
+  ],
+  [
+    "Fake Bank KYC Lock",
+    "नकली बैंक KYC रोक",
+    "Nakli Bank KYC Lock"
+  ],
+  [
+    "Work-from-Home Task Scam",
+    "घर से काम की धोखाधड़ी",
+    "Ghar Se Kaam Ka Scam"
+  ],
+  [
+    "Zero Data Upload:",
+    "कोई डेटा अपलोड नहीं:",
+    "Koi Data Upload Nahi:"
+  ],
+  [
+    "Your message never leaves your device or gets transmitted to external servers.",
+    "आपका संदेश डिवाइस से बाहर या बाहरी सर्वर पर नहीं भेजा जाता।",
+    "Aapka message device se bahar ya external servers par nahi bheja jaata."
+  ],
+  [
+    "How it Works in Practice",
+    "इसे कैसे इस्तेमाल करें",
+    "Ise Kaise Istemaal Karein"
+  ],
+  [
+    "Copy the whole text:",
+    "पूरा संदेश कॉपी करें:",
+    "Poora Message Copy Karein:"
+  ],
+  [
+    "Highlight the SMS or WhatsApp message and copy it into the text box.",
+    "SMS या WhatsApp संदेश चुनें और टेक्स्ट बॉक्स में कॉपी करें।",
+    "SMS ya WhatsApp message select karke text box mein copy karein."
+  ],
+  [
+    "Copy suspicious links:",
+    "संदिग्ध लिंक कॉपी करें:",
+    "Shakki Links Copy Karein:"
+  ],
+  [
+    "Paste isolated shortlinks (like tinyurl, bit.ly, or unusual .cc/.xyz addresses) into the URL field.",
+    "छोटे लिंक (जैसे tinyurl, bit.ly या असामान्य .cc/.xyz पते) URL वाले बॉक्स में डालें।",
+    "Short links (jaise tinyurl, bit.ly ya ajeeb .cc/.xyz addresses) URL field mein paste karein."
+  ],
+  [
+    "Try the 3 presets:",
+    "3 तैयार उदाहरण आज़माएँ:",
+    "3 Taiyar Examples Try Karein:"
+  ],
+  [
+    "Want to test how Satark operates? Tap any sample preset button to load realistic scams instantly.",
+    "सतर्क की जाँच देखना चाहते हैं? किसी तैयार उदाहरण के बटन पर क्लिक करें।",
+    "Satark ki jaanch dekhni hai? Kisi bhi sample preset button par click karein."
+  ],
+  [
+    "Safe sandboxing:",
+    "सुरक्षित जाँच:",
+    "Safe Jaanch:"
+  ],
+  [
+    "The analyzer never connects to the link. It dissects the web address safely on your phone or laptop.",
+    "विश्लेषक लिंक से कनेक्ट नहीं होता। वह आपके फ़ोन या लैपटॉप पर वेब पते की सुरक्षित जाँच करता है।",
+    "Analyzer link se connect nahi hota. Woh aapke phone ya laptop par web address ko safely check karta hai."
+  ],
+  [
+    "Did You Know?",
+    "क्या आप जानते हैं?",
+    "Kya Aap Jaante Hain?"
+  ],
+  [
+    "Scammers often use fake urgency (\"within 2 hours\") or impersonate government departments to cause panic. Satark reads the patterns, not your private secrets.",
+    "ठग अक्सर झूठी जल्दबाज़ी (\"2 घंटे के भीतर\") या सरकारी विभाग की नकली पहचान से डराते हैं। सतर्क इन पैटर्न की जाँच करता है, आपके निजी रहस्यों की नहीं।",
+    "Scammers jhoothi jaldbaazi (\"2 ghante ke andar\") ya sarkari department ki nakli pehchaan se daraate hain. Satark patterns check karta hai, private secrets nahi."
+  ],
+  [
+    "Understand Your Instant Safety Verdict",
+    "अपना सुरक्षा परिणाम समझें",
+    "Apna Safety Result Samjhein"
+  ],
+  [
+    "Satark issues three clear, color-coded verdict signals with actionable safety advice",
+    "सतर्क तीन रंगों में स्पष्ट परिणाम और सुरक्षा के लिए कदम बताता है",
+    "Satark teen rangon mein saaf results aur safety ke steps batata hai"
+  ],
+  [
+    "High Danger Detected",
+    "अधिक खतरे के संकेत",
+    "Zyada Khatre Ke Sanket"
+  ],
+  [
+    "CRITICAL RISK SCORE",
+    "अत्यंत गंभीर खतरा",
+    "BAHUT ZYADA KHATRA"
+  ],
+  [
+    "Triggers immediate high-severity markers such as demanding OTPs, threatening immediate electric cutoffs, fake arrest warrants (\"digital arrest\"), or deceptive lookalike bank links.",
+    "OTP माँगना, तुरंत बिजली काटने की धमकी, नकली गिरफ्तारी (\"डिजिटल अरेस्ट\") या बैंक जैसे दिखने वाले भ्रामक लिंक गंभीर संकेत हैं।",
+    "OTP ki maang, turant bijli kaatne ki dhamki, nakli arrest (\"digital arrest\") ya bank jaise dikhne wale fake links serious sanket hain."
+  ],
+  [
+    "What you must do:",
+    "आपको क्या करना चाहिए:",
+    "Aapko Kya Karna Chahiye:"
+  ],
+  [
+    "Do NOT click any link. Do NOT call the phone number in the SMS. Never share an OTP or make any payment.",
+    "कोई लिंक न खोलें। SMS में दिए नंबर पर कॉल न करें। OTP न बताएँ और भुगतान न करें।",
+    "Koi link mat kholein. SMS ke number par call mat karein. OTP share ya payment mat karein."
+  ],
+  [
+    "INDICATOR: FRAUD PATTERN MATCH",
+    "संकेत: धोखाधड़ी का पैटर्न मिला",
+    "SANKET: FRAUD PATTERN MILA"
+  ],
+  [
+    "CAUTION",
+    "सावधानी",
+    "SAVDHANI"
+  ],
+  [
+    "Borderline Urgency",
+    "हल्का जल्दबाज़ी का दबाव",
+    "Halka Jaldbaazi Ka Pressure"
+  ],
+  [
+    "MODERATE RISK SCORE",
+    "मध्यम खतरा",
+    "MADHYAM KHATRA"
+  ],
+  [
+    "Contains mild urgency language (like 'fee overdue', 'account review required') or points to unfamiliar domains where legitimacy cannot be verified offline.",
+    "थोड़ी जल्दबाज़ी वाले शब्द ('शुल्क बाकी', 'खाते की समीक्षा ज़रूरी') या अनजान डोमेन, जिनकी सत्यता ऑफ़लाइन तय नहीं हो सकती।",
+    "Halki jaldbaazi ('fee overdue', 'account review required') ya anjaan domain, jinki sachchai offline verify nahi ho sakti."
+  ],
+  [
+    "Verify by opening your official bank app or checking your electricity meter bill separately. Never trust the link inside the SMS.",
+    "बैंक का आधिकारिक ऐप खोलकर या बिजली का बिल अलग से जाँचकर पुष्टि करें। SMS के लिंक पर भरोसा न करें।",
+    "Bank ki official app kholkar ya bijli ka bill alag se check karke verify karein. SMS ke link par bharosa mat karein."
+  ],
+  [
+    "INDICATOR: AMBIGUOUS OR SENSITIVE",
+    "संकेत: अस्पष्ट या संवेदनशील",
+    "SANKET: ASPASHT YA SENSITIVE"
+  ],
+  [
+    "NO RED FLAGS",
+    "खतरे का संकेत नहीं",
+    "KHATRE KA SANKET NAHI"
+  ],
+  [
+    "Standard Pattern",
+    "सामान्य पैटर्न",
+    "Aam Pattern"
+  ],
+  [
+    "LOW RISK / TYPICAL ALERT",
+    "कम खतरा / सामान्य सूचना",
+    "KAM KHATRA / AAM ALERT"
+  ],
+  [
+    "Conforms to regular transactional debit/credit notifications with proper bank safety disclaimers (e.g. \"Do not share OTP with anyone\").",
+    "संदेश सामान्य लेन-देन की सूचना जैसा है और उसमें बैंक की सुरक्षा चेतावनी है (जैसे \"OTP किसी को न बताएँ\")।",
+    "Message aam debit/credit notification jaisa hai aur bank ki safety warning hai (jaise \"OTP kisi ko na batayein\")."
+  ],
+  [
+    "Golden Rule:",
+    "ज़रूरी नियम:",
+    "Zaroori Niyam:"
+  ],
+  [
+    "Remember that genuine banks will never ask you for passwords or PINs over phone calls or external web forms.",
+    "याद रखें, असली बैंक फ़ोन कॉल या बाहरी वेब फ़ॉर्म पर पासवर्ड या PIN नहीं माँगते।",
+    "Yaad rakhein, asli bank phone call ya external web form par password ya PIN nahi maangte."
+  ],
+  [
+    "INDICATOR: STANDARD FORMAT",
+    "संकेत: सामान्य प्रारूप",
+    "SANKET: AAM FORMAT"
+  ],
+  [
+    "Spot Highlighted Red Flags & Evidence",
+    "खतरे के चिह्नित शब्द और साक्ष्य देखें",
+    "Highlight Kiye Khatre Aur Evidence Dekhein"
+  ],
+  [
+    "Satark highlights exact trap words and de-fangs risky links so you never accidentally click",
+    "सतर्क जाल में फँसाने वाले शब्द दिखाता है और जोखिम वाले लिंक निष्क्रिय करता है, ताकि वे गलती से न खुलें",
+    "Satark phansaane wale shabd highlight karta hai aur risky links safe text banata hai, taaki galti se na khulein"
+  ],
+  [
+    "Forensic Inspector View",
+    "साक्ष्य जाँच दृश्य",
+    "Evidence Inspector View"
+  ],
+  [
+    "3 Flags Triggered",
+    "3 खतरे के संकेत मिले",
+    "3 Khatre Ke Sanket Mile"
+  ],
+  [
+    "1. Urgency / Coercion",
+    "1. जल्दबाज़ी / दबाव",
+    "1. Jaldbaazi / Dabaav"
+  ],
+  [
+    "Nighttime cutoff threat creates artificial panic.",
+    "रात में बिजली काटने की धमकी से डर पैदा किया जाता है।",
+    "Raat mein bijli kaatne ki dhamki se darr paida hota hai."
+  ],
+  [
+    "2. Pressure Tactic",
+    "2. दबाव बनाने की तरकीब",
+    "2. Dabaav Banaane Ki Tarqeeb"
+  ],
+  [
+    "Forces victim to act without thinking.",
+    "पीड़ित को बिना सोचे कदम उठाने पर मजबूर करता है।",
+    "Victim ko bina soche action lene par majboor karta hai."
+  ],
+  [
+    "3. Risky Domain",
+    "3. जोखिम वाला डोमेन",
+    "3. Risk Wala Domain"
+  ],
+  [
+    "Uses suspicious non-government .cc domain.",
+    "संदिग्ध गैर-सरकारी .cc डोमेन का उपयोग करता है।",
+    "Shakki gair-sarkari .cc domain ka istemaal karta hai."
+  ],
+  [
+    "EXPLAINABLE EVIDENCE",
+    "समझने योग्य साक्ष्य",
+    "SAMAJHNE LAYAK EVIDENCE"
+  ],
+  [
+    "No Vague Scores. Real Plain Explanations.",
+    "अस्पष्ट स्कोर नहीं। सरल और स्पष्ट कारण।",
+    "Uljhe Scores Nahi. Seedhe Aur Saaf Reasons."
+  ],
+  [
+    "Traditional detectors just give a confusing percentage. Satark pinpoints the exact deceptive tricks scammers use in plain language across",
+    "आम जाँच प्रणालियाँ केवल उलझाने वाला प्रतिशत देती हैं। सतर्क ठगों की सटीक चालें सरल भाषा में बताता है:",
+    "Aam detectors sirf uljhaane wala percentage dete hain. Satark scammers ki exact chaalein seedhi bhasha mein batata hai:"
+  ],
+  [
+    "English, Hindi, and Hinglish",
+    "अंग्रेज़ी, हिंदी और हिंग्लिश",
+    "English, Hindi Aur Hinglish"
+  ],
+  [
+    "Links are Made Safe (Defanged):",
+    "लिंक निष्क्रिय किए जाते हैं:",
+    "Links Safe Text Banaye Jaate Hain:"
+  ],
+  [
+    "All suspicious web addresses are turned into unclickable text so you never accidentally open an infected site.",
+    "सभी संदिग्ध वेब पते ऐसे टेक्स्ट बनते हैं जिन्हें खोला नहीं जा सकता, ताकि हानिकारक साइट गलती से न खुले।",
+    "Sabhi shakki web addresses aise text bante hain jinhe click nahi kar sakte, taaki harmful site galti se na khule."
+  ],
+  [
+    "Localized Risk Advice:",
+    "आपकी भाषा में सुरक्षा सलाह:",
+    "Aapki Bhasha Mein Safety Advice:"
+  ],
+  [
+    "Explains clearly in idioms you understand: \"Nakli bijli bill link\", \"Fake job offer\", or \"Fraud bank call notice\".",
+    "आसान भाषा में समझाता है: \"नकली बिजली बिल लिंक\", \"झूठी नौकरी का प्रस्ताव\" या \"बैंक के नाम पर फ़र्ज़ी कॉल\"।",
+    "Aasaan bhasha mein samjhata hai: \"Nakli bijli bill link\", \"Fake job offer\" ya \"Fraud bank call notice\"."
+  ],
+  [
+    "Take Action in the Golden Hour",
+    "ज़रूरी समय में कदम उठाएँ",
+    "Zaroori Waqt Mein Action Lein"
+  ],
+  [
+    "Every minute counts. Immediate steps to safeguard your funds and alert authorities",
+    "हर मिनट ज़रूरी है। अपने पैसे बचाने और अधिकारियों को सूचित करने के कदम",
+    "Har minute zaroori hai. Paise bachane aur authorities ko alert karne ke steps"
+  ],
+  [
+    "24x7 FREE HELPLINE",
+    "24x7 निःशुल्क हेल्पलाइन",
+    "24x7 FREE HELPLINE"
+  ],
+  [
+    "Dial 1930 Immediately",
+    "तुरंत 1930 पर कॉल करें",
+    "Turant 1930 Par Call Karein"
+  ],
+  [
+    "If any money was transferred, calling",
+    "अगर पैसे भेज दिए गए हैं, तो",
+    "Agar paise transfer ho gaye hain, toh"
+  ],
+  [
+    "(National Cybercrime Reporting Helpline) within 1–2 hours allows authorities to freeze fraudulent transactions before scammers withdraw funds.",
+    "(राष्ट्रीय साइबर अपराध हेल्पलाइन) पर 1–2 घंटे के भीतर कॉल करने से ठगों के पैसे निकालने से पहले लेन-देन रोकने में मदद मिलती है।",
+    "(National Cybercrime Helpline) par 1–2 ghante mein call karne se scammers ke nikaalne se pehle transaction rokne mein madad milti hai."
+  ],
+  [
+    "Call 1930 (Toll Free)",
+    "1930 पर कॉल करें (निःशुल्क)",
+    "1930 Par Call Karein (Free)"
+  ],
+  [
+    "CHAKSHU PORTAL",
+    "चक्षु पोर्टल",
+    "CHAKSHU PORTAL"
+  ],
+  [
+    "Report Suspect Number",
+    "संदिग्ध नंबर की रिपोर्ट करें",
+    "Shakki Number Report Karein"
+  ],
+  [
+    "Received a fraudulent WhatsApp call or scam SMS sender code? Report it directly on Government of India's",
+    "फ़र्ज़ी WhatsApp कॉल या धोखाधड़ी वाला SMS मिला? इसकी रिपोर्ट भारत सरकार के",
+    "Fake WhatsApp call ya scam SMS mila? Ise Bharat Sarkar ke"
+  ],
+  [
+    "Sanchar Saathi (Chakshu)",
+    "संचार साथी (चक्षु)",
+    "Sanchar Saathi (Chakshu)"
+  ],
+  [
+    "portal to blacklist the criminal mobile number.",
+    "पोर्टल पर करें ताकि अपराधी का मोबाइल नंबर प्रतिबंधित किया जा सके।",
+    "portal par report karein taaki criminal mobile number blacklist ho sake."
+  ],
+  [
+    "Visit sancharsaathi.gov.in/sfc",
+    "sancharsaathi.gov.in/sfc खोलें",
+    "sancharsaathi.gov.in/sfc Kholein"
+  ],
+  [
+    "FIR COMPLAINT READY",
+    "FIR शिकायत के लिए तैयार",
+    "FIR COMPLAINT TAIYAR"
+  ],
+  [
+    "1-Click Police Evidence Copy",
+    "एक क्लिक में पुलिस के लिए साक्ष्य",
+    "Ek Click Mein Police Ke Liye Evidence"
+  ],
+  [
+    "Satark generates a formatted incident report containing exact suspect URLs, timestamp, and triggered indicators ready to paste directly into cyber crime complaint forms.",
+    "सतर्क संदिग्ध URL, समय और मिले संकेतों की रिपोर्ट तैयार करता है, जिसे साइबर अपराध शिकायत फ़ॉर्म में पेस्ट किया जा सकता है।",
+    "Satark shakki URL, time aur mile sanketon ki report banata hai, jise cybercrime complaint form mein paste kar sakte hain."
+  ],
+  [
+    "Copy Sample Evidence Template",
+    "साक्ष्य का नमूना कॉपी करें",
+    "Sample Evidence Template Copy Karein"
+  ],
+  [
+    "Frequently Asked Questions",
+    "अक्सर पूछे जाने वाले सवाल",
+    "Aksar Pooche Jaane Wale Sawaal"
+  ],
+  [
+    "Common questions about privacy, accuracy, and handling suspicious incidents",
+    "गोपनीयता, जाँच की सटीकता और संदिग्ध घटनाओं से जुड़े सवाल",
+    "Privacy, jaanch ki accuracy aur shakki incidents se jude sawaal"
+  ],
+  [
+    "CITIZEN FAQ",
+    "नागरिकों के सवाल",
+    "NAGRIKON KE SAWAAL"
+  ],
+  [
+    "Will Satark read my phone messages or inbox automatically?",
+    "क्या सतर्क मेरे फ़ोन के संदेश अपने आप पढ़ेगा?",
+    "Kya Satark Mere Phone Messages Khud Padhega?"
+  ],
+  [
+    "No, never.",
+    "नहीं, कभी नहीं।",
+    "Nahi, Kabhi Nahi."
+  ],
+  [
+    "Satark cannot read or access your SMS inbox, WhatsApp chats, or personal contacts. You retain full control: only messages you deliberately copy and paste into the box are evaluated.",
+    "सतर्क आपके SMS, WhatsApp चैट या संपर्क नहीं पढ़ सकता। केवल वही संदेश जाँचे जाते हैं जिन्हें आप स्वयं कॉपी करके बॉक्स में डालते हैं।",
+    "Satark aapke SMS, WhatsApp chats ya contacts nahi padh sakta. Sirf wahi messages check hote hain jinhe aap khud copy-paste karte hain."
+  ],
+  [
+    "Does a \"No Known Red Flags\" (Green) verdict mean 100% safe?",
+    "क्या हरे रंग का परिणाम 100% सुरक्षित होने का मतलब है?",
+    "Kya Green Result Ka Matlab 100% Safe Hai?"
+  ],
+  [
+    "No automated tool guarantees 100% immunity.",
+    "कोई स्वचालित प्रणाली 100% सुरक्षा की गारंटी नहीं देती।",
+    "Koi automatic tool 100% safety ki guarantee nahi deta."
+  ],
+  [
+    "Green means the message matches standard bank notification structures and contains no known coercive red flags. Always verify unexpected payment requests with your bank.",
+    "हरा रंग सामान्य बैंक सूचना जैसा संदेश और किसी ज्ञात दबाव के संकेत का न मिलना बताता है। अनपेक्षित भुगतान की माँग की पुष्टि बैंक से करें।",
+    "Green ka matlab message aam bank notification jaisa hai aur koi jaana-pehchana pressure signal nahi mila. Unexpected payment request bank se verify karein."
+  ],
+  [
+    "Why is my message not saved or logged anywhere?",
+    "मेरा संदेश कहीं सेव क्यों नहीं किया जाता?",
+    "Mera Message Kahin Save Kyon Nahi Hota?"
+  ],
+  [
+    "Satark runs directly inside your web browser’s temporary volatile memory. When you refresh or close the tab, all analyzed text is permanently erased. No database or cloud server ever logs your paste.",
+    "सतर्क ब्राउज़र की अस्थायी मेमोरी में चलता है। टैब रिफ़्रेश या बंद करने पर जाँचा गया टेक्स्ट मिट जाता है। पेस्ट किया संदेश डेटाबेस या क्लाउड पर लॉग नहीं होता।",
+    "Satark browser ki temporary memory mein chalta hai. Tab refresh ya band karne par checked text mit jaata hai. Paste kiya message database ya cloud par log nahi hota."
+  ],
+  [
+    "What should I do if I already clicked a suspicious link?",
+    "अगर मैंने संदिग्ध लिंक खोल लिया तो क्या करूँ?",
+    "Agar Maine Shakki Link Khol Liya Toh Kya Karun?"
+  ],
+  [
+    "Close the browser tab immediately. Do not enter any passwords or OTPs. If you downloaded any app or APK file, delete it right away and call your bank to temporarily freeze internet banking access.",
+    "तुरंत टैब बंद करें। पासवर्ड या OTP न डालें। कोई ऐप या APK डाउनलोड किया है तो उसे हटाएँ और बैंक से इंटरनेट बैंकिंग अस्थायी रूप से रोकने के लिए कहें।",
+    "Turant tab band karein. Password ya OTP na daalein. App ya APK download kiya hai toh hata dein aur bank se internet banking temporarily rokne ko kahein."
+  ],
+  [
+    "Ready to inspect a suspicious message?",
+    "संदिग्ध संदेश जाँचने के लिए तैयार हैं?",
+    "Shakki Message Check Karne Ke Liye Taiyar Hain?"
+  ],
+  [
+    "Test any SMS or web address right now with instant offline forensic analysis.",
+    "किसी SMS या वेब पते की तुरंत ऑफ़लाइन जाँच करें।",
+    "Kisi SMS ya web address ki turant offline jaanch karein."
+  ],
+  [
+    "Open Forensic Analyzer",
+    "विश्लेषक खोलें",
+    "Analyzer Kholein"
+  ],
+  [
+    "Citizen Guide",
+    "नागरिक मार्गदर्शिका",
+    "Nagrik Guide"
+  ],
+  [
+    "Free, privacy-first civic utility built to protect citizens across Bharat from phishing, electricity cutoff scams, and fake digital arrest coercion. All processing executes 100% on your device with zero data retention.",
+    "भारत के नागरिकों को फ़िशिंग, बिजली कटौती की धोखाधड़ी और नकली डिजिटल अरेस्ट से बचाने की निःशुल्क निजी सेवा। डेटा रखे बिना आपके डिवाइस पर जाँच।",
+    "Bharat ke nagrikon ko phishing, bijli cutoff scams aur nakli digital arrest se bachane ki free private seva. Data rakhe bina aapke device par jaanch."
+  ],
+  [
+    "Satark provides investigative guidance, not a legal or commercial guarantee of safety. Unknown or unavailable links are never treated as safe. Always verify financial alerts directly through official bank branches or apps.",
+    "सतर्क जाँच में मार्गदर्शन देता है, सुरक्षा की कानूनी या व्यावसायिक गारंटी नहीं। अनजान लिंक सुरक्षित नहीं माने जाते। बैंक की शाखा या आधिकारिक ऐप से पुष्टि करें।",
+    "Satark jaanch mein guidance deta hai, safety ki legal ya commercial guarantee nahi. Anjaan links safe nahi maane jaate. Bank branch ya official app se verify karein."
+  ],
+  [
+    "Civic Research Unit",
+    "नागरिक अनुसंधान इकाई",
+    "Nagrik Research Team"
+  ],
+  [
+    "Official Portals:",
+    "आधिकारिक पोर्टल:",
+    "Official Portals:"
+  ],
+  [
+    "Citizen Protection Online",
+    "ऑनलाइन नागरिक सुरक्षा",
+    "Online Nagrik Suraksha"
+  ],
+  [
+    "Check Another Message",
+    "दूसरा संदेश जाँचें",
+    "Doosra Message Check Karein"
+  ],
+  [
+    "Local Execution",
+    "स्थानीय जाँच",
+    "Local Jaanch"
+  ],
+  [
+    "Print Dossier",
+    "साक्ष्य रिपोर्ट प्रिंट करें",
+    "Evidence Report Print Karein"
+  ],
+  [
+    "Export JSON",
+    "JSON डाउनलोड करें",
+    "JSON Download Karein"
+  ],
+  [
+    "Engine:",
+    "इंजन:",
+    "Engine:"
+  ],
+  [
+    "Client WASM Heuristic",
+    "क्लाइंट WASM नियम",
+    "Client WASM Niyam"
+  ],
+  [
+    "Latency:",
+    "लगा समय:",
+    "Laga Samay:"
+  ],
+  [
+    "Cloud Egress:",
+    "क्लाउड पर डेटा:",
+    "Cloud Par Data:"
+  ],
+  [
+    "Confidentiality:",
+    "गोपनीयता:",
+    "Privacy:"
+  ],
+  [
+    "In-Memory Sandboxed",
+    "मेमोरी में सुरक्षित सीमित",
+    "Memory Mein Surakshit"
+  ],
+  [
+    "VERDICT: SUSPICIOUS",
+    "परिणाम: संदिग्ध",
+    "RESULT: SHAKKI"
+  ],
+  [
+    "Severity: Critical Level 4",
+    "गंभीरता: अत्यंत गंभीर स्तर 4",
+    "Gambhirta: Bahut Zyada Level 4"
+  ],
+  [
+    "High Probability of Coercive Cybercrime & Phishing Impersonation",
+    "दबाव वाली साइबर धोखाधड़ी और नकली पहचान के प्रबल संकेत",
+    "Dabaav Wale Cybercrime Aur Nakli Pehchaan Ke Strong Sanket"
+  ],
+  [
+    "CRITICAL DIRECTIVE:",
+    "ज़रूरी निर्देश:",
+    "ZAROORI NIRDESH:"
+  ],
+  [
+    "DO NOT CLICK LINK OR DISCLOSE CREDENTIALS. Message impersonates State Bank of India with coercive account termination threats and illicit OTP solicitation.",
+    "लिंक न खोलें और गोपनीय जानकारी न दें। संदेश SBI बनकर खाता बंद करने की धमकी देता है और OTP माँगता है।",
+    "Link mat kholein aur private details na dein. Message SBI bankar account band karne ki dhamki deta hai aur OTP maangta hai."
+  ],
+  [
+    "Threat Score Accumulation",
+    "खतरे का कुल स्कोर",
+    "Khatre Ka Total Score"
+  ],
+  [
+    "Threshold: 4 pts (High)",
+    "सीमा: 4 अंक (अधिक)",
+    "Limit: 4 Points (Zyada)"
+  ],
+  [
+    "Calculated: 75% Risk",
+    "गणना: 75% खतरा",
+    "Hisab: 75% Khatra"
+  ],
+  [
+    "Dial 1930 Cyber Helpline (Immediate Golden Hour)",
+    "1930 साइबर हेल्पलाइन पर तुरंत कॉल करें",
+    "1930 Cyber Helpline Par Turant Call Karein"
+  ],
+  [
+    "Report on Chakshu (DoT)",
+    "चक्षु (DoT) पर रिपोर्ट करें",
+    "Chakshu (DoT) Par Report Karein"
+  ],
+  [
+    "Submitted Message Deconstruction (Verbatim Highlighting)",
+    "भेजे गए संदेश की जाँच (मूल शब्द चिह्नित)",
+    "Bheje Gaye Message Ki Jaanch (Asli Shabd Highlight)"
+  ],
+  [
+    "Character-exact lexical offsets identified by 7-stage deterministic engine.",
+    "7 चरणों की नियम आधारित जाँच से अक्षर स्तर पर संकेतों की पहचान।",
+    "7-stage niyam aadharit jaanch se exact characters par sanketon ki pehchaan."
+  ],
+  [
+    "Execution Isolation: Embedded link rendered unclickable to protect user device environment.",
+    "सुरक्षा: डिवाइस को सुरक्षित रखने के लिए संदेश का लिंक खोला नहीं जा सकता।",
+    "Suraksha: Device ko safe rakhne ke liye message ka link click nahi kiya ja sakta."
+  ],
+  [
+    "Span Coordinates",
+    "अक्षरों का स्थान",
+    "Characters Ki Jagah"
+  ],
+  [
+    "Trigger Match",
+    "मिला संकेत",
+    "Mila Sanket"
+  ],
+  [
+    "Heuristic Rule",
+    "पहचान नियम",
+    "Pehchaan Ka Niyam"
+  ],
+  [
+    "Risk Weight",
+    "खतरे का भार",
+    "Khatre Ka Weight"
+  ],
+  [
+    "Offline URL Forensics (Zero External Lookups)",
+    "URL की ऑफ़लाइन जाँच (बाहरी खोज नहीं)",
+    "URL Ki Offline Jaanch (External Lookup Nahi)"
+  ],
+  [
+    "Strict deterministic syntax, TLD risk registries, and pattern decomposition.",
+    "निश्चित नियमों, TLD जोखिम सूची और पते के पैटर्न की जाँच।",
+    "Tay niyamon, TLD risk list aur address patterns ki jaanch."
+  ],
+  [
+    "TARGET DOMAIN:",
+    "जाँचा गया डोमेन:",
+    "CHECK KIYA DOMAIN:"
+  ],
+  [
+    "HIGH_RISK_CONSTRUCT",
+    "अधिक_जोखिम_वाला_पता",
+    "ZYADA_RISK_WALA_ADDRESS"
+  ],
+  [
+    "Insecure Transport",
+    "असुरक्षित कनेक्शन",
+    "Unsafe Connection"
+  ],
+  [
+    "[FLAGGED]",
+    "[संकेत मिला]",
+    "[SANKET MILA]"
+  ],
+  [
+    "Missing HTTPS encryption. Uses plaintext",
+    "HTTPS एन्क्रिप्शन नहीं है। उपयोग करता है बिना एन्क्रिप्शन वाला",
+    "HTTPS encryption nahi hai. Istemaal karta hai bina encryption wala"
+  ],
+  [
+    ", highly vulnerable to man-in-the-middle and credential harvesting.",
+    ", जिससे बीच में डेटा चोरी और पासवर्ड चुराने का खतरा बढ़ता है।",
+    ", jisse beech mein data aur password chori ka khatra badhta hai."
+  ],
+  [
+    "Abusive TLD Category",
+    "दुरुपयोग वाले TLD की श्रेणी",
+    "Risk Wale TLD Ki Category"
+  ],
+  [
+    "Target registered under",
+    "पता पंजीकृत है",
+    "Address Registered Hai"
+  ],
+  [
+    ". Classified as high-frequency disposable registrar in national cyber databases.",
+    "। साइबर डेटाबेस में अधिक दुरुपयोग वाले अस्थायी पंजीकरण की श्रेणी।",
+    ". Cyber databases mein zyada misuse wale temporary registration ki category."
+  ],
+  [
+    "Domain Obfuscation",
+    "भ्रामक डोमेन नाम",
+    "Bhramit Karne Wala Domain"
+  ],
+  [
+    "Contains multiple hyphens (",
+    "कई हाइफ़न हैं (",
+    "Kai Hyphens Hain ("
+  ],
+  [
+    "). Classical synthetic domain technique to mislead visual verification.",
+    ")। देखने में सही लगने के लिए बनाया गया भ्रामक डोमेन।",
+    "). Dekhne mein sahi lagne ke liye banaaya gaya bhramit domain."
+  ],
+  [
+    "Impersonation Typo-squatting",
+    "मिलते-जुलते नाम से नकली पहचान",
+    "Milte-Julte Naam Se Nakli Pehchaan"
+  ],
+  [
+    "Mimics legitimate banking portal nomenclature without authorized ownership under",
+    "अधिकृत स्वामित्व के बिना बैंक के आधिकारिक पोर्टल जैसा नाम दिखाता है:",
+    "Bina authorized ownership ke bank ke official portal jaisa naam dikhata hai:"
+  ],
+  [
+    "or RBI-approved gateways.",
+    "या RBI द्वारा स्वीकृत गेटवे।",
+    "ya RBI-approved gateways."
+  ],
+  [
+    "Live WHOIS & Cloud Reputation Check",
+    "ऑनलाइन WHOIS और क्लाउड प्रतिष्ठा जाँच",
+    "Live WHOIS Aur Cloud Reputation Check"
+  ],
+  [
+    "[UNAVAILABLE]",
+    "[अनुपलब्ध]",
+    "[UPLABDH NAHI]"
+  ],
+  [
+    "Policy Enforced:",
+    "लागू नीति:",
+    "Laagu Policy:"
+  ],
+  [
+    "Offline Zero-Cloud Egress Policy",
+    "ऑफ़लाइन और क्लाउड पर डेटा न भेजने की नीति",
+    "Offline Aur Cloud Par Data Na Bhejne Ki Policy"
+  ],
+  [
+    ". No DNS lookups or exterior server calls dispatched. Unavailable evidence is strictly treated as neutral, not safe.",
+    "। कोई DNS खोज या बाहरी सर्वर कॉल नहीं। अनुपलब्ध साक्ष्य को तटस्थ माना जाता है, सुरक्षित नहीं।",
+    ". Koi DNS lookup ya external server call nahi. Evidence na milne ko neutral maana jaata hai, safe nahi."
+  ],
+  [
+    "Reason Cards & Psychological Coercion Vectors",
+    "कारण और मानसिक दबाव की चालें",
+    "Reasons Aur Mansik Dabaav Ki Chaalein"
+  ],
+  [
+    "Transparent explainability translating technical triggers into human intuition.",
+    "तकनीकी संकेतों के पीछे के कारण आसान भाषा में।",
+    "Technical sanketon ke peeche ke reasons aasaan bhasha mein."
+  ],
+  [
+    "4 VECTORS ACTIVE",
+    "4 संकेत सक्रिय",
+    "4 SANKET ACTIVE"
+  ],
+  [
+    "Coercive Account Suspension Threat",
+    "खाता बंद करने की धमकी",
+    "Account Band Karne Ki Dhamki"
+  ],
+  [
+    "Scammers trigger acute panic by falsely claiming bank accounts or SIM cards will be terminated immediately unless instant compliance is given.",
+    "ठग झूठा दावा करते हैं कि तुरंत बात न मानने पर बैंक खाता या SIM बंद हो जाएगा, जिससे डर पैदा होता है।",
+    "Scammers jhootha daava karte hain ki turant baat na maanne par bank account ya SIM band ho jaayega, jisse darr paida hota hai."
+  ],
+  [
+    "Artificial Urgency & Time Scarcity",
+    "झूठी जल्दबाज़ी और समय का दबाव",
+    "Jhoothi Jaldbaazi Aur Samay Ka Dabaav"
+  ],
+  [
+    "Lexical catalysts like",
+    "दबाव बनाने वाले शब्द जैसे",
+    "Dabaav Banaane Wale Shabd Jaise"
+  ],
+  [
+    "or",
+    "या",
+    "ya"
+  ],
+  [
+    "eliminate reflective thinking and prevent victims from verifying with branch personnel.",
+    "सोचने का समय नहीं देते और बैंक की शाखा से पुष्टि करने से रोकते हैं।",
+    "sochne ka samay nahi dete aur bank branch se verify karne se rokte hain."
+  ],
+  [
+    "Illicit Credential & OTP Solicitation",
+    "ग़ैरकानूनी पासवर्ड और OTP की माँग",
+    "Galat Tareeqe Se Password Aur OTP Ki Maang"
+  ],
+  [
+    "Legitimate banking institutions strictly prohibit SMS or telephonic requests for one-time passwords, login PINs, or card CVVs under RBI directives.",
+    "RBI निर्देशों के अनुसार असली बैंक SMS या फ़ोन पर OTP, लॉगिन PIN या कार्ड CVV नहीं माँगते।",
+    "RBI ke niyamon ke mutabik asli bank SMS ya phone par OTP, login PIN ya card CVV nahi maangte."
+  ],
+  [
+    "Deceptive Unregistered Hyperlink",
+    "भ्रामक अपंजीकृत लिंक",
+    "Bhramit Karne Wala Unregistered Link"
+  ],
+  [
+    "Routes victims to a simulated web page hosting malicious credential fields designed to execute instant unauthorized UPI and IMPS transactions.",
+    "पीड़ित को नकली पेज पर ले जाता है, जहाँ जानकारी चुराकर अनधिकृत UPI और IMPS लेन-देन किए जा सकते हैं।",
+    "Victim ko nakli page par le jaata hai, jahan details churaakar unauthorized UPI aur IMPS transactions kiye ja sakte hain."
+  ],
+  [
+    "Auditable Forensic Evidence Ledger",
+    "सत्यापन योग्य साक्ष्य सूची",
+    "Verify Karne Layak Evidence List"
+  ],
+  [
+    "15 Standardized Inspection Points (Section 7 Heuristics)",
+    "15 मानक जाँच बिंदु (खंड 7 के नियम)",
+    "15 Standard Check Points (Section 7 Ke Niyam)"
+  ],
+  [
+    "6 / 15 TRIGGERED",
+    "6 / 15 संकेत मिले",
+    "6 / 15 SANKET MILE"
+  ],
+  [
+    "1. Demands OTP, PIN, or CVV credentials",
+    "1. OTP, PIN या CVV की माँग",
+    "1. OTP, PIN Ya CVV Ki Maang"
+  ],
+  [
+    "[TRIGGERED]",
+    "[संकेत मिला]",
+    "[SANKET MILA]"
+  ],
+  [
+    "2. Requests sensitive identity (SIM, Aadhaar)",
+    "2. संवेदनशील पहचान की माँग (SIM, आधार)",
+    "2. Sensitive Pehchaan Ki Maang (SIM, Aadhaar)"
+  ],
+  [
+    "[NOT TRIGGERED]",
+    "[संकेत नहीं मिला]",
+    "[SANKET NAHI MILA]"
+  ],
+  [
+    "3. Artificial time pressure / urgency markers",
+    "3. झूठी जल्दबाज़ी / समय का दबाव",
+    "3. Jhoothi Jaldbaazi / Samay Ka Dabaav"
+  ],
+  [
+    "4. Threat of service cancellation or KYC lapse",
+    "4. सेवा या KYC बंद होने की धमकी",
+    "4. Service Ya KYC Band Hone Ki Dhamki"
+  ],
+  [
+    "5. Intimidation via account blocking or arrest",
+    "5. खाता बंद या गिरफ्तारी का डर",
+    "5. Account Band Ya Arrest Ka Darr"
+  ],
+  [
+    "6. Unsolicited lottery, prize or cashback",
+    "6. अनचाही लॉटरी, इनाम या कैशबैक",
+    "6. Bina Maange Lottery, Inaam Ya Cashback"
+  ],
+  [
+    "7. Work-from-home tasks / advance deposits",
+    "7. घर से काम / अग्रिम जमा राशि",
+    "7. Ghar Se Kaam / Advance Deposit"
+  ],
+  [
+    "8. Impersonates official banking authority",
+    "8. बैंक अधिकारी होने का दिखावा",
+    "8. Bank Officer Hone Ka Dikhawa"
+  ],
+  [
+    "9. Instant loan approval with processing fee",
+    "9. शुल्क लेकर तुरंत ऋण की मंज़ूरी",
+    "9. Fee Lekar Turant Loan Ki Manzoori"
+  ],
+  [
+    "10. Collect request or approval deception",
+    "10. भुगतान अनुरोध या मंज़ूरी से धोखा",
+    "10. Collect Request Ya Approval Se Dhoka"
+  ],
+  [
+    "11. Courier or customs clearance fees",
+    "11. कूरियर या सीमा शुल्क की माँग",
+    "11. Courier Ya Customs Fee Ki Maang"
+  ],
+  [
+    "12. Mistaken transfer / subsidy refund lure",
+    "12. गलत ट्रांसफ़र / सब्सिडी वापसी का लालच",
+    "12. Galat Transfer / Subsidy Refund Ka Laalach"
+  ],
+  [
+    "13. URL offline heuristic anomalies",
+    "13. URL के ऑफ़लाइन असामान्य संकेत",
+    "13. URL Ke Offline Ajeeb Sanket"
+  ],
+  [
+    "14. Live Cloud Domain reputation lookup",
+    "14. डोमेन की ऑनलाइन प्रतिष्ठा खोज",
+    "14. Domain Ki Live Reputation Jaanch"
+  ],
+  [
+    "15. External ML Classifier Module",
+    "15. बाहरी ML वर्गीकरण प्रणाली",
+    "15. External ML Classification System"
+  ],
+  [
+    "[NOT USED]",
+    "[उपयोग नहीं हुआ]",
+    "[ISTEMAAL NAHI HUA]"
+  ],
+  [
+    "Recommended Immediate Civic Safety Actions",
+    "तुरंत उठाए जाने वाले सुरक्षा कदम",
+    "Turant Uthaane Wale Safety Steps"
+  ],
+  [
+    "Self-defense protocol to preserve financial security.",
+    "पैसों की सुरक्षा के लिए स्वयं उठाए जाने वाले कदम।",
+    "Paise ki suraksha ke liye khud uthaane wale steps."
+  ],
+  [
+    "GOLDEN HOUR",
+    "ज़रूरी समय",
+    "ZAROORI WAQT"
+  ],
+  [
+    "1. Freeze NetBanking Channels",
+    "1. नेटबैंकिंग रोकें",
+    "1. NetBanking Rokein"
+  ],
+  [
+    "If OTP or credentials were submitted on this link, instantly dial your bank's emergency debit card / netbanking blocking helpline.",
+    "अगर लिंक पर OTP या गोपनीय जानकारी दी है, तो तुरंत बैंक की कार्ड / नेटबैंकिंग रोकने वाली हेल्पलाइन पर कॉल करें।",
+    "Agar link par OTP ya private details di hain, toh turant bank ki card / netbanking blocking helpline par call karein."
+  ],
+  [
+    "2. Dial 1930 Cybercrime Helpline",
+    "2. 1930 साइबर अपराध हेल्पलाइन पर कॉल करें",
+    "2. 1930 Cybercrime Helpline Par Call Karein"
+  ],
+  [
+    "Report immediate transaction reference codes to the National Cybercrime Portal within 2 hours to initiate merchant freeze.",
+    "लेन-देन रोकने की कार्रवाई के लिए 2 घंटे के भीतर राष्ट्रीय साइबर अपराध पोर्टल को संदर्भ नंबर बताएँ।",
+    "Transaction rokne ki action ke liye 2 ghante mein National Cybercrime Portal ko reference numbers batayein."
+  ],
+  [
+    "3. Lodge Chakshu Grievance",
+    "3. चक्षु पर शिकायत करें",
+    "3. Chakshu Par Complaint Karein"
+  ],
+  [
+    "Report fraudulent sender SMS shortcode (e.g. +91 / fake bank header) to DoT at",
+    "धोखाधड़ी वाले SMS नंबर या नकली बैंक नाम की शिकायत DoT को करें:",
+    "Scam SMS number ya nakli bank header ki complaint DoT ko karein:"
+  ],
+  [
+    "4. Do Not Forward To Family",
+    "4. परिवार को फ़ॉरवर्ड न करें",
+    "4. Family Ko Forward Na Karein"
+  ],
+  [
+    "Delete suspect SMS thread and warn domestic contacts against unexpected KYC deactivation notices.",
+    "संदिग्ध SMS हटाएँ और घर के लोगों को अचानक KYC बंद होने वाले फ़र्ज़ी संदेशों से सावधान करें।",
+    "Shakki SMS hataayein aur ghar walon ko achanak KYC band hone wale fake messages se savdhan karein."
+  ],
+  [
+    "FIR-Ready Evidence Dossier",
+    "FIR के लिए तैयार साक्ष्य रिपोर्ट",
+    "FIR Ke Liye Taiyar Evidence Report"
+  ],
+  [
+    "Standardized format accepted by cyber police stations and bank grievance cells.",
+    "साइबर पुलिस और बैंक शिकायत विभाग के लिए मानक प्रारूप।",
+    "Cyber police aur bank complaint department ke liye standard format."
+  ],
+  [
+    "Copy Text",
+    "टेक्स्ट कॉपी करें",
+    "Text Copy Karein"
+  ],
+  [
+    "SHA-256 Checksum:",
+    "SHA-256 जाँच मान:",
+    "SHA-256 Checksum:"
+  ],
+  [
+    "Audit Seal Verified",
+    "जाँच सत्यापित",
+    "Jaanch Verified"
+  ],
+  [
+    "Civic Safety Mandate & Transparency Doctrine",
+    "नागरिक सुरक्षा और पारदर्शिता नीति",
+    "Nagrik Suraksha Aur Transparency Policy"
+  ],
+  [
+    "Red-flag guidance, not an absolute guarantee of safety. In compliance with Section 8 forensic validation protocols,",
+    "यह खतरे के संकेतों की जानकारी है, पूर्ण सुरक्षा की गारंटी नहीं। खंड 8 के सत्यापन नियमों के अनुसार,",
+    "Yeh khatre ke sanketon ki guidance hai, poori safety ki guarantee nahi. Section 8 ke verification niyamon ke mutabik,"
+  ],
+  [
+    "unavailable evidence is never treated as safe or negative",
+    "अनुपलब्ध साक्ष्य को सुरक्षित या नकारात्मक नहीं माना जाता",
+    "evidence na milne ko safe ya negative nahi maana jaata"
+  ],
+  [
+    ". Satark operates exclusively in client memory with zero cloud egress to maintain complete citizen privacy.",
+    "। गोपनीयता के लिए सतर्क केवल क्लाइंट मेमोरी में चलता है और क्लाउड पर डेटा नहीं भेजता।",
+    ". Privacy ke liye Satark sirf client memory mein chalta hai aur cloud par data nahi bhejta."
+  ],
+  [
+    "Official Incident Portals:",
+    "आधिकारिक शिकायत पोर्टल:",
+    "Official Complaint Portals:"
+  ],
+  [
+    "Forensic Dev Unit",
+    "विश्लेषण विकास इकाई",
+    "Analysis Development Team"
+  ],
+  [
+    "Citizen Cyber Defense Initiative • Open Heuristics",
+    "नागरिक साइबर सुरक्षा पहल • खुले पहचान नियम",
+    "Nagrik Cyber Suraksha Pehal • Open Niyam"
+  ],
+  [
+    "Enter a message to inspect.",
+    "जाँचने के लिए संदेश डालें।",
+    "Jaanchne Ke Liye Message Daalein."
+  ],
+  [
+    "Inspecting red flags…",
+    "खतरे के संकेत जाँचे जा रहे हैं…",
+    "Khatre Ke Sanket Check Ho Rahe Hain…"
+  ],
+  [
+    "Could not reach the Satark server. Please start the server and try again.",
+    "सतर्क सर्वर से संपर्क नहीं हुआ। सर्वर चालू करके फिर कोशिश करें।",
+    "Satark server se connect nahi hua. Server chalu karke dobara try karein."
+  ],
+  [
+    "Analysis timed out. Please try again.",
+    "जाँच में अधिक समय लगा। फिर कोशिश करें।",
+    "Jaanch Mein Zyada Waqt Laga. Dobara Try Karein."
+  ],
+  [
+    "Analysis could not be completed. Please try again.",
+    "जाँच पूरी नहीं हो सकी। फिर कोशिश करें।",
+    "Jaanch Poori Nahi Hui. Dobara Try Karein."
+  ],
+  [
+    "Copied!",
+    "कॉपी हो गया!",
+    "Copy Ho Gaya!"
+  ],
+  [
+    "Copy unavailable — select dossier text",
+    "कॉपी नहीं हुआ — रिपोर्ट का टेक्स्ट चुनें",
+    "Copy Nahi Hua — Report Ka Text Chunein"
+  ],
+  [
+    "Switch to dark mode",
+    "डार्क मोड चुनें",
+    "Dark Mode Chunein"
+  ],
+  [
+    "Switch to light mode",
+    "लाइट मोड चुनें",
+    "Light Mode Chunein"
+  ],
+  [
+    "Open full forensic dossier",
+    "पूरी साक्ष्य रिपोर्ट खोलें",
+    "Poori Evidence Report Kholein"
+  ],
+  [
+    "Main navigation",
+    "मुख्य नेविगेशन",
+    "Main Navigation"
+  ],
+  [
+    "Dismiss error",
+    "त्रुटि बंद करें",
+    "Error Band Karein"
+  ],
+  [
+    "Severity: High",
+    "गंभीरता: अधिक",
+    "Gambhirta: Zyada"
+  ],
+  [
+    "Severity: Caution",
+    "गंभीरता: सावधानी",
+    "Gambhirta: Savdhani"
+  ],
+  [
+    "Severity: Low",
+    "गंभीरता: कम",
+    "Gambhirta: Kam"
+  ],
+  [
+    "Suspicious indicators detected in the submitted message",
+    "भेजे गए संदेश में संदिग्ध संकेत मिले",
+    "Bheje Gaye Message Mein Shakki Sanket Mile"
+  ],
+  [
+    "Review the detected indicators before proceeding",
+    "आगे बढ़ने से पहले मिले संकेतों की जाँच करें",
+    "Aage Badhne Se Pehle Mile Sanket Check Karein"
+  ],
+  [
+    "No known red flags found in this message",
+    "इस संदेश में कोई ज्ञात खतरे का संकेत नहीं मिला",
+    "Is Message Mein Koi Jaana-Pehchana Khatra Nahi Mila"
+  ],
+  [
+    "Red-flag guidance, not a guarantee of safety. Always verify unexpected banking messages through official channels.",
+    "यह खतरे की जानकारी है, सुरक्षा की गारंटी नहीं। अनपेक्षित बैंक संदेशों की पुष्टि आधिकारिक माध्यम से करें।",
+    "Yeh khatre ki guidance hai, safety ki guarantee nahi. Unexpected bank messages official channel se verify karein."
+  ],
+  [
+    "Do not disclose credentials or send payments. Verify the sender through official channels.",
+    "गोपनीय जानकारी न दें और भुगतान न करें। आधिकारिक माध्यम से भेजने वाले की पुष्टि करें।",
+    "Private details ya payment na dein. Official channel se sender verify karein."
+  ],
+  [
+    "Detected",
+    "संकेत मिला",
+    "Sanket Mila"
+  ],
+  [
+    "No lexical indicators detected.",
+    "शब्दों में कोई संकेत नहीं मिला।",
+    "Shabdon Mein Koi Sanket Nahi Mila."
+  ],
+  [
+    "No separate link submitted",
+    "अलग लिंक नहीं दिया गया",
+    "Alag Link Nahi Diya Gaya"
+  ],
+  [
+    "Unavailable — link evidence was not checked.",
+    "अनुपलब्ध — लिंक के साक्ष्य नहीं जाँचे गए।",
+    "Uplabdh Nahi — Link Evidence Check Nahi Hua."
+  ],
+  [
+    "No offline URL anomalies detected.",
+    "URL में ऑफ़लाइन कोई असामान्य संकेत नहीं मिला।",
+    "URL Mein Offline Koi Ajeeb Sanket Nahi Mila."
+  ],
+  [
+    "Live WHOIS and cloud reputation: unavailable. Unavailable evidence is never treated as safe.",
+    "ऑनलाइन WHOIS और प्रतिष्ठा जाँच अनुपलब्ध है। अनुपलब्ध साक्ष्य को सुरक्षित नहीं माना जाता।",
+    "Live WHOIS aur reputation check uplabdh nahi. Evidence na milne ko safe nahi maana jaata."
+  ],
+  [
+    "Red-flag guidance, not a guarantee of safety.",
+    "यह खतरे के संकेतों की जानकारी है, सुरक्षा की गारंटी नहीं।",
+    "Yeh khatre ke sanketon ki guidance hai, safety ki guarantee nahi."
+  ],
+  [
+    "Sample preview — run an inspection to generate findings for your message.",
+    "यह एक नमूना है — अपने संदेश के नतीजे पाने के लिए जाँच करें।",
+    "Yeh sample preview hai — apne message ke nateeje ke liye inspection chalayein."
+  ],
+  [
+    "Run an inspection to generate a dossier.",
+    "रिपोर्ट बनाने के लिए जाँच करें।",
+    "Report banane ke liye inspection chalayein."
+  ],
+  [
+    "Heuristic points, not a probability",
+    "नियमों के अंक, संभावना नहीं",
+    "Niyamon ke points, probability nahi"
+  ],
+  [
+    "LOCAL RULE ENGINE ACTIVE",
+    "स्थानीय नियम इंजन सक्रिय",
+    "LOCAL RULE ENGINE ACTIVE"
+  ],
+  [
+    "Local rule engine",
+    "स्थानीय नियम इंजन",
+    "Local rule engine"
+  ],
+  [
+    "Current session dossier",
+    "वर्तमान सत्र की रिपोर्ट",
+    "Is session ki report"
+  ],
+  [
+    "Plain-text evidence summary for your records.",
+    "आपके रिकॉर्ड के लिए साक्ष्य का सारांश।",
+    "Aapke record ke liye evidence ka text summary."
+  ],
+  [
+    "Paste a message here. Leave blank if you only have a link.",
+    "यहाँ संदेश लिखें। केवल लिंक हो तो इसे खाली छोड़ें।",
+    "Yahan message paste karein. Sirf link ho toh ise khali chhodein."
+  ],
+  [
+    "Check text only, a link only, or both. At least one field is required.",
+    "केवल संदेश, केवल लिंक या दोनों जाँचें। कम से कम एक फ़ील्ड भरें।",
+    "Sirf text, sirf link, ya dono check karein. Kam se kam ek field bharein."
+  ],
+  [
+    "Enter a message, a link, or both to inspect.",
+    "जाँच के लिए संदेश, लिंक या दोनों दर्ज करें।",
+    "Jaanch ke liye message, link, ya dono daalein."
+  ],
+  [
+    "Link must be 2048 characters or fewer.",
+    "लिंक 2048 अक्षरों या उससे कम का होना चाहिए।",
+    "Link 2048 characters ya usse kam ka hona chahiye."
+  ],
+  [
+    "No message provided — link-only analysis.",
+    "कोई संदेश नहीं दिया गया — केवल लिंक की जाँच।",
+    "Message nahi diya gaya — sirf link ki jaanch."
+  ],
+  [
+    "Link-only check: offline URL patterns checked. Website contents, ownership, and live reputation have not been verified.",
+    "केवल लिंक की जाँच: ऑफलाइन URL पैटर्न जाँचे गए। वेबसाइट की सामग्री, स्वामित्व और लाइव प्रतिष्ठा सत्यापित नहीं हैं।",
+    "Sirf link ki jaanch: offline URL patterns check hue. Website content, ownership aur live reputation verify nahi hue."
+  ],
+  [
+    "Text-only check: scam language patterns checked. Sender identity and the truth of the message have not been verified.",
+    "केवल संदेश की जाँच: ठगी की भाषा के पैटर्न जाँचे गए। भेजने वाले की पहचान और संदेश की सच्चाई सत्यापित नहीं हैं।",
+    "Sirf text ki jaanch: scam language patterns check hue. Sender ki pehchaan aur message ki sachchai verify nahi hui."
+  ],
+  [
+    "Text and link check: local scam patterns checked. Sender identity, website contents, and live reputation have not been verified.",
+    "संदेश और लिंक की जाँच: स्थानीय ठगी के पैटर्न जाँचे गए। भेजने वाले की पहचान, वेबसाइट की सामग्री और लाइव प्रतिष्ठा सत्यापित नहीं हैं।",
+    "Text aur link ki jaanch: local scam patterns check hue. Sender ki pehchaan, website content aur live reputation verify nahi hue."
+  ],
+  [
+    "Suspicious indicators detected in the submitted content",
+    "दर्ज सामग्री में संदिग्ध संकेत मिले",
+    "Diye gaye content mein shakki sanket mile"
+  ],
+  [
+    "No known red flags found in the submitted content",
+    "दर्ज सामग्री में कोई ज्ञात खतरे का संकेत नहीं मिला",
+    "Diye gaye content mein koi jaana pehchaana red flag nahi mila"
+  ]
+]

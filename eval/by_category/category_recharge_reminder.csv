@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D010,BSNL: Your prepaid plan expires on 05-Nov. Recharge with Rs 197 for 30 days unlimited calls and 1GB daily data at portal.bsnl.in/recharge.,genuine,en,recharge_reminder,1,easy,0,synthetic-ai-dev-draft,,
+D026,Airtel notice: Aapka current plan kal expire ho raha hai. Calls aur data dono band ho jayenge. Renew karein airtel.in/recharge pe. Last date kal.,genuine,hinglish,recharge_reminder,1,easy,0,synthetic-ai-dev-draft,,

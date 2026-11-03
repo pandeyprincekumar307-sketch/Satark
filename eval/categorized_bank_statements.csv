@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes,source_dataset,detector_verdict,detector_score,detector_rules,detected_urls,url_flags
+D046,आईडीबीआई बैंक: आपके चालू खाता XX9041 का तिमाही ई-स्टेटमेंट आपकी पंजीकृत ईमेल पर प्रेषित कर दिया गया है। पासवर्ड आपके पैन कार्ड के पहले 4 अक्षर व जन्म वर्ष है। विवरण हेतु mPassbook देखें।,genuine,hi,bank_statement_notice,0,easy,0,synthetic-ai-dev-draft,,,dev_set.csv,No known red flags found,0,,,
+D050,Union Bank: Your quarterly account statement for Jul-Sep 2026 is ready. Access via the Union Bank mobile app or request a copy at your branch. For queries call 1800-XXX-XXXX.,genuine,en,bank_statement_notice,0,easy,0,synthetic-ai-dev-draft,,,dev_set.csv,No known red flags found,0,,,

@@ -1,0 +1,2 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D013,"Hi, I accidentally transferred Rs 5,000 to your wallet instead of another contact. Kindly return it via the refund link so I can confirm receipt: paytm-p2p-refund.top/verify",scam,en,upi_collect,1,hard,0,synthetic-ai-dev-draft,,Social engineering accidental-transfer scam tricking victim into approving collect; no flagged keywords.

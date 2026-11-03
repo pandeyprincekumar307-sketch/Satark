@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D030,Kotak Mahindra Bank: Aapke a/c XX2918 ka periodic KYC verification due hai. Nearest branch me visit karein original PAN aur Aadhaar lekar. Bank kabhi online link se KYC nahi karata.,genuine,hinglish,genuine_kyc_reminder,0,hard,0,synthetic-ai-dev-draft,,Genuine bank KYC notice directing to physical branch; contains trigger word KYC.
+D040,Canara Bank: Your periodic re-KYC is overdue. Avoid account limitations by visiting your home branch with valid photo ID. Do not click any links claiming to be from the bank.,genuine,en,genuine_kyc_reminder,0,hard,0,synthetic-ai-dev-draft,,Official KYC compliance notice with anti-phishing advisory; contains trigger words KYC and links.

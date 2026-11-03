@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D011,"State Bank se: Aapke a/c se Rs 15,000 ka transfer request hua hai. Agar yeh aapne nahi kiya to cancel karne ke liye OTP 203918 hamare helpdesk ko batayein.",scam,hinglish,otp,0,easy,0,synthetic-ai-dev-draft,,
+D045,"Security Dept: A suspicious Rs 28,999 purchase was attempted on your Kotak card XX4201. To cancel this charge tell the officer your verification code 301948 immediately.",scam,en,otp,0,easy,0,synthetic-ai-dev-draft,,

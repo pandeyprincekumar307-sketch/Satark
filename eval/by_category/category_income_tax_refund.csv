@@ -1,0 +1,2 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D007,"Income Tax Department: Your AY 2025-26 assessment shows excess TDS of Rs 18,430. Submit verified bank details for direct credit at itrefund-filing.co.in/claim",scam,en,income_tax_refund,1,hard,0,synthetic-ai-dev-draft,,"Phishing as IT dept requesting bank details via fake domain; avoids OTP, KYC, urgent and lottery keywords."

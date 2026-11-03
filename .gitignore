@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+*/.env
+*/.env.*
+!.env.example
+!*/.env.example
+
+# Build outputs
+dist/
+*/dist/
+build/
+.next/
+out/
+coverage/
+
+# Logs
+logs/
+*/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Playwright generated artifacts & MCP
+.playwright-mcp/
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+
+# Cache
+.cache/
+.npm/
+.turbo/
+.vite/
+.vitest/
+.vitest-cache/
+
+# Temp and Scratch Files
+tmp/
+temp/
+scratch/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS and Editor Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+
+Satark_Finale_Prep_Kit.pdf
+GEMINI.md
+design/

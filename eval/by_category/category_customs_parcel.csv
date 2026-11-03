@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D025,"International courier clearance: Consignment CT201948 from Singapore is held at Chennai Air Cargo. Pay customs duty Rs 2,340 to release. Contact clearance desk 044-XXXXX82.",scam,en,customs_parcel,0,hard,0,synthetic-ai-dev-draft,,"Fake customs clearance demand with STD landline; avoids OTP, KYC, urgent and lottery keywords."
+D049,"सीमा शुल्क विभाग: आपके नाम पर दुबई से आया पार्सल कस्टम्स में अटका है। KYC एवं ₹3,500 शुल्क जमा करने हेतु अधिकारी से 011-XXXXX29 पर बात करें।",scam,hi,customs_parcel,0,easy,0,synthetic-ai-dev-draft,,

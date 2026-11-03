@@ -1,0 +1,481 @@
+{
+  "bulk": {
+    "singleMode": "Single message",
+    "bulkMode": "Check links from CSV",
+    "title": "Bulk link check",
+    "description": "Upload a CSV, then check all its links in one click.",
+    "chooseFile": "Choose CSV file",
+    "fileHint": "CSV up to 1 MB · Up to 500 unique links",
+    "formats": "Supports URL/link columns, message text, and lists with one URL per line.",
+    "normalization": "Domains without a scheme are inspected as http:// links.",
+    "reading": "Reading CSV…",
+    "stats": "{{rows}} rows · {{links}} unique links",
+    "skipped": "{{count}} rows without links",
+    "duplicates": "{{count}} repeated links checked only once",
+    "preview": "Links ready to check",
+    "previewMore": "And {{count}} more links",
+    "checkAll": "Check all {{count}} links",
+    "checking": "Checking {{count}} links…",
+    "cancel": "Cancel",
+    "cancelled": "Check cancelled. You can start again.",
+    "reset": "Clear CSV",
+    "resultTitle": "Link check results",
+    "resultCount": "{{count}} links checked",
+    "emptyTitle": "Check a whole list at once",
+    "emptyBody": "Choose your CSV to find links automatically. Each link gets its own result.",
+    "scope": "Checks link patterns only. Live reputation and website availability are not checked. A result with no known red flags is not a safety guarantee.",
+    "privacy": "The CSV is read in your browser. Only extracted links are sent to the Satark server; they are not stored.",
+    "rowsColumn": "CSV row",
+    "linkColumn": "Link",
+    "verdictColumn": "Result",
+    "scoreColumn": "Score",
+    "flagsColumn": "Red flags",
+    "noFlags": "No known URL red flags",
+    "errorTitle": "Could not check this CSV",
+    "fileError": "The file could not be read. Choose it again.",
+    "fileType": "Choose a .csv file.",
+    "malformed_csv": "CSV format is invalid. Check quotes, headers, and column counts.",
+    "no_links": "No supported links found. Use a URL/link column or message text.",
+    "too_many_links": "This CSV contains more than 500 unique links. Split it into smaller files.",
+    "file_too_large": "Choose a CSV of 1 MB or less.",
+    "url_too_long": "A link is longer than 2,048 characters. Shorten or remove that entry.",
+    "unsupported_columns": "No recognized link or message column was found. Use url, link, website, text, or message.",
+    "invalid_url": "A link could not be read. Check the URL format."
+  },
+  "app": {
+    "title": "SATARK — Explainable Scam Detection"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "hindi": "हिंदी",
+    "hinglish": "Hinglish"
+  },
+  "header": {
+    "brandTagline": "Understand the red flags before you act.",
+    "console": "ANALYSIS CONSOLE",
+    "apiConnection": "Local API connection",
+    "analyzer": "Analyzer",
+    "howItWorks": "How it works",
+    "homeLabel": "Satark home",
+    "navigationLabel": "Main navigation"
+  },
+  "dashboard": {
+    "eyebrow": "Explainable scam triage",
+    "title": "Understand the red flags before you act.",
+    "threatSignals": "Indian cyber threat signals",
+    "reference": "Reference",
+    "privacyTitle": "Privacy first",
+    "privacyBody": "Your message is analyzed for this request and is not saved by the client. Avoid sharing passwords or live OTPs.",
+    "resultsRegion": "Scam analysis results",
+    "footerBrand": "Civic Scam Defense",
+    "footerDisclaimer": "Guidance only — a message without known red flags is not guaranteed safe. Verify through official channels.",
+    "signals": [
+      {
+        "title": "Urgency / Panic",
+        "example": "\"expire today\", \"within 2 hrs\", \"electricity cut\""
+      },
+      {
+        "title": "Credential Lure",
+        "example": "\"share OTP\", \"KYC update link\", \"verify PAN\""
+      },
+      {
+        "title": "Authority Impersonation",
+        "example": "Fake police, CBI, parcel or court notice"
+      },
+      {
+        "title": "Task Scam / Rewards",
+        "example": "Upfront fees, lottery wins or guaranteed returns"
+      }
+    ]
+  },
+  "input": {
+    "title": "Message intake cockpit",
+    "ready": "Ready",
+    "sampleLoader": "Quick benchmark loader",
+    "pastedText": "Pasted raw text",
+    "messageKinds": "(SMS, WhatsApp, UPI alert)",
+    "messagePlaceholder": "Paste the message you received, including any links...",
+    "multipleLinksHint": "You can include several links in the same message. Each link will be checked and shown separately.",
+    "attachedLink": "Attached link / domain",
+    "optional": "(optional)",
+    "urlPlaceholder": "Paste a suspicious URL or domain",
+    "clearUrl": "Clear URL",
+    "analyze": "Execute analysis",
+    "analyzing": "Running triage analysis…",
+    "privacyNote": "Analysis is sent only to your configured Satark API. Do not paste passwords or live OTPs.",
+    "characterCount": "{{count}} / 2000",
+    "sampleScam": "Scam sample",
+    "sampleClean": "Clean alert",
+    "viewSampleSet": "View {{count}} messages",
+    "samples": {
+      "kyc": "KYC scam",
+      "job": "Job-fee scam",
+      "bank": "Genuine bank alert",
+      "parcel": "Fake parcel notice",
+      "lottery": "Lottery prize scam",
+      "upi": "UPI refund scam"
+    }
+  },
+  "errors": {
+    "title": "Analysis could not be completed",
+    "retry": "Try again",
+    "invalid_input": "Enter a message (up to 2000 characters), a valid web link (up to 2048 characters), or both.",
+    "too_large": "Please check the message (1 to 2000 characters).",
+    "unsupported": "Unsupported request format. Please try again.",
+    "rate_limited": "Too many requests. Please wait a minute and try again.",
+    "server_error": "Server error occurred. Please try again later.",
+    "network_error": "Could not reach the Satark server. Is it running?",
+    "timeout": "Analysis timed out after 12 seconds. Please try again.",
+    "bad_response": "Received an invalid response from server. Please try again."
+  },
+  "workbench": {
+    "liveTriage": "Live triage evaluation",
+    "analysisResults": "Analysis results",
+    "newAnalysis": "New analysis",
+    "loadingEyebrow": "Analysis in progress",
+    "loadingTitle": "Checking the message for red flags…",
+    "loadingBody": "Looking for urgency, credential requests and suspicious URL patterns.",
+    "emptyEyebrow": "Your analysis workbench",
+    "emptyTitle": "Results will appear here",
+    "emptyBody": "Paste a message or load a sample to see its risk category, exact flagged phrases, evidence ledger and safety steps.",
+    "ruleBased": "Rule-based signals",
+    "explainable": "Explainable findings",
+    "api": "Local API connection",
+    "disclaimer": "Red-flag guidance, not a guarantee of safety. Verify through official channels."
+  },
+  "risk": {
+    "Suspicious": {
+      "label": "High risk detected",
+      "heading": "Critical fraud signature detected",
+      "detail": "Multiple scam indicators were found. Do not click links, share OTPs, or send money."
+    },
+    "Caution": {
+      "label": "Caution advised",
+      "heading": "Unverified patterns detected",
+      "detail": "Verify the sender through an official channel before taking any action."
+    },
+    "clear": {
+      "label": "No known red flags found",
+      "heading": "No known red flags found",
+      "detail": "This result is not a guarantee of safety. Verify through official channels if unsure."
+    },
+    "resultLabel": "Analysis result",
+    "score": "Calculated risk index",
+    "scoreLabel": "Risk score",
+    "lower": "Lower signal",
+    "review": "Review carefully",
+    "high": "High risk"
+  },
+  "message": {
+    "title": "Fragment inspector & token markup",
+    "characters": "{{count}} characters",
+    "indicator_one": "{{count}} red-flag indicator identified. Highlighted phrases match server-validated evidence.",
+    "indicator_other": "{{count}} red-flag indicators identified. Highlighted phrases match server-validated evidence.",
+    "triggeredRule": "Triggered rule: {{rules}}"
+  },
+  "ledger": {
+    "title": "Evidence ledger",
+    "deterministic": "Deterministic rules",
+    "ruleColumn": "Rule / security check",
+    "statusColumn": "Triage status",
+    "triggered": "Triggered",
+    "not_triggered": "Clear",
+    "unavailable": "Unavailable",
+    "not_used": "Not evaluated",
+    "urlInspection": "URL inspection",
+    "urlInspectionCount": "URL inspection · {{count}} links",
+    "submittedLink": "Provided link",
+    "linkNotInspected": "This link was not included in the inspection results.",
+    "noAnomalies": "No structural anomalies reported for this URL.",
+    "unavailableNote": "Unavailable means a check was not performed; it does not mean safe.",
+    "checks": {
+      "otp": "OTP, PIN or CVV request",
+      "sensitiveInfo": "Sensitive identity information request",
+      "urgency": "Artificial urgency or time pressure",
+      "kyc": "Service cancellation or KYC-expiry threat",
+      "fear": "Account blocking or legal threat",
+      "reward": "Unsolicited prize, lottery or cashback claim",
+      "jobFee": "Upfront fee for a job or work-from-home task",
+      "impersonation": "Impersonation of an official authority",
+      "loanFee": "Loan offer requiring advance processing fees",
+      "upiCollect": "UPI collect request or PIN-to-receive-money trick",
+      "advanceFee": "Advance fee to release a shipment, loan or documents",
+      "refund": "Unexpected refund or subsidy lure",
+      "deceptiveLink": "Deceptive link indicators",
+      "urlHeuristics": "URL heuristic analysis",
+      "urlReputation": "URL reputation lookup",
+      "classifier": "Machine-learning classifier",
+      "securityCheck": "Security check"
+    },
+    "urlFlags": {
+      "no_https": "Not using HTTPS",
+      "at_sign": "At-sign URL credential trick",
+      "ip_address": "IP address used as domain",
+      "punycode": "Punycode domain",
+      "url_shortener": "Shortened URL",
+      "suspicious_tld": "Suspicious domain ending",
+      "many_hyphens": "Multiple hyphens in domain",
+      "brand_lookalike": "Brand lookalike domain",
+      "typosquat": "Possible brand-name misspelling",
+      "homoglyph": "Lookalike character substitution"
+    }
+  },
+  "reasons": {
+    "title_one": "Why this looks risky ({{count}} reason)",
+    "title_other": "Why this looks risky ({{count}} reasons)",
+    "empty": "No specific red-flag explanation was returned for this message.",
+    "showingEnglish": "Showing English",
+    "matchedPhrase": "Matched phrase:"
+  },
+  "safety": {
+    "title": "Immediate safety protocol",
+    "action": "Action {{number}}"
+  },
+  "report": {
+    "title": "Report this incident (Government of India)",
+    "description": "Report fraudulent messages and financial fraud to the official authorities immediately.",
+    "helpline": "Financial fraud helpline",
+    "call1930": "Call 1930",
+    "tollFree": "Toll free",
+    "dot": "DoT Sanchar Saathi",
+    "chakshu": "Chakshu portal",
+    "reportSms": "Report SMS & call scams",
+    "ministry": "Ministry of Home Affairs",
+    "fileFir": "File an official cybercrime report online",
+    "prepare": "Prepare report evidence for police or cyber desk:",
+    "copy": "Copy report summary",
+    "copied": "Summary copied!",
+    "copyError": "Could not copy automatically. Please copy the text manually.",
+    "summaryTitle": "SATARK SCAM INCIDENT REPORT SUMMARY",
+    "riskCategory": "Risk category",
+    "score": "Score",
+    "flags": "Flags",
+    "timestamp": "Timestamp",
+    "flaggedTriggers": "Flagged triggers",
+    "structuralWarning": "Heuristic structural warning",
+    "urlEvidence": "Suspicious URL evidence",
+    "noneDetected": "None detected",
+    "messageExcerpt": "Analyzed message excerpt",
+    "noText": "(No text provided)",
+    "generated": "Generated securely by Satark."
+  },
+  "footer": {
+    "productName": "SATARK",
+    "brand": "Civic Scam Defense",
+    "disclaimer": "Guidance only — a message without known red flags is not guaranteed safe. Verify through official channels."
+  },
+  "validation": {
+    "back": "Back to Analyzer",
+    "title": "Architecture & validation",
+    "badge": "Local deterministic scam detection",
+    "heading": "How SATARK works",
+    "intro": "Satark runs a local, length-preserving rule engine that returns transparent forensic evidence without retaining messages.",
+    "analyzerCtaTitle": "Check a suspicious message",
+    "analyzerCtaBody": "Use the Analyzer to see detection, evidence, and recommended next steps for a message.",
+    "analyzerCtaButton": "Open Analyzer",
+    "integrationTitle": "National cyber safety resources",
+    "stagesLabel": "STAGES",
+    "processLabel": "PROCESS",
+    "safeguardsLabel": "SAFEGUARDS",
+    "evaluationLabel": "EVALUATION",
+    "interpretationLabel": "INTERPRETATION",
+    "transparencyLabel": "TRANSPARENCY",
+    "auditTrailLabel": "AUDIT TRAIL",
+    "knownGapsLabel": "KNOWN GAPS",
+    "pipelineTitle": "7-stage detection architecture",
+    "pipeline": [
+      {
+        "title": "Input",
+        "desc": "Boundary validation rejects oversized payloads and limits message text to 2,000 characters."
+      },
+      {
+        "title": "Prepare",
+        "desc": "Unicode NFC normalization preserves original character positions for accurate highlights."
+      },
+      {
+        "title": "Privacy layer",
+        "desc": "Messages are processed in volatile memory without external lookups, message logs or persistence."
+      },
+      {
+        "title": "Parallel signals",
+        "desc": "Bounded regular expressions and local lookalike-domain checks identify known risk patterns."
+      },
+      {
+        "title": "Aggregate",
+        "desc": "Signals are scored into Suspicious, Caution or No known red flags found, with an evidence ledger."
+      },
+      {
+        "title": "Explain",
+        "desc": "Rule-based findings are explained in English, Hindi and Hinglish."
+      },
+      {
+        "title": "Results",
+        "desc": "Actionable safety steps are paired with verified Indian cybercrime reporting channels."
+      }
+    ],
+    "securityTitle": "Security & privacy commitments",
+    "security": [
+      {
+        "title": "No storage or logging",
+        "desc": "Submitted messages are not written to disk, databases or application logs; analysis runs in memory."
+      },
+      {
+        "title": "10 KB request limit",
+        "desc": "The HTTP API rejects payloads above 10 KB to limit resource exhaustion."
+      },
+      {
+        "title": "No external URL lookups",
+        "desc": "URL structure and lookalike checks run locally without contacting domain servers."
+      },
+      {
+        "title": "No dynamic HTML injection",
+        "desc": "Message highlighting uses React text nodes and never inserts untrusted HTML."
+      }
+    ],
+    "benchmarkTitle": "Empirical benchmark results",
+    "benchmarkBadge": "Synthetic benchmark datasets",
+    "sets": {
+      "dev": {
+        "label": "Dev (rules tuned on this)",
+        "badge": "Tuned set",
+        "description": "Rules were iteratively tuned on this set; this is a training-like measurement."
+      },
+      "probe": {
+        "label": "Probe (independent check)",
+        "badge": "Independent check",
+        "description": "Written independently after tuning and never used to tune the rules."
+      },
+      "test": {
+        "label": "Test (frozen, run once)",
+        "badge": "Frozen benchmark",
+        "description": "The frozen test set was run once; rules were not changed afterwards."
+      }
+    },
+    "scoredRows": "{{scored}} scored rows ({{total}} total)",
+    "rows": "{{count}} rows",
+    "scamGenuine": "{{scam}} scam / {{genuine}} genuine",
+    "metricsRegion": "{{dataset}} metrics table",
+    "policy": "Policy",
+    "confusion": "TP / FP / TN / FN",
+    "precision": "Precision",
+    "recall": "Recall (scams caught)",
+    "falseWarning": "False warning rate (FPR)",
+    "strict": "STRICT",
+    "strictNote": "(red verdict only)",
+    "loose": "LOOSE",
+    "looseNote": "(amber + red verdicts)",
+    "notRun": "Not run yet",
+    "hindiRowsNote": "Hindi note: Devanagari scam detection rules are not implemented yet; recall on Hindi messages is limited ({{count}} Hindi rows in this set).",
+    "hindiRowsFootnote": "Hindi (Devanagari) rows",
+    "howReadTitle": "How to read these numbers",
+    "plainGuide": "Plain English guide",
+    "hindiGuide": "Hindi-language guide",
+    "guide": [
+      {
+        "label": "STRICT:",
+        "text": "Only the red verdict (Suspicious, score ≥ 4) counts as a scam alert."
+      },
+      {
+        "label": "LOOSE:",
+        "text": "Amber (Caution, score 1–3) and red verdicts count as scam alerts."
+      },
+      {
+        "label": "False warning rate (FPR):",
+        "text": "The share of genuine messages that triggered an alert."
+      },
+      {
+        "label": "Trade-off:",
+        "text": "Higher recall may also increase false warnings on genuine messages."
+      }
+    ],
+    "hindiGuideItems": [
+      {
+        "label": "STRICT:",
+        "text": "Only a definite red verdict (Suspicious) is counted as a warning."
+      },
+      {
+        "label": "LOOSE:",
+        "text": "Both amber (Caution) and red verdicts are counted as warnings."
+      },
+      {
+        "label": "False warning rate:",
+        "text": "The share of genuine messages that received a warning by mistake."
+      },
+      {
+        "label": "Trade-off:",
+        "text": "Trying to catch more scams can also increase warnings on genuine messages."
+      }
+    ],
+    "limitationsOfMetrics": "What these numbers do not mean",
+    "metricDisclaimers": [
+      {
+        "label": "Synthetic messages:",
+        "text": "Messages were generated for testing and were not collected from real phones."
+      },
+      {
+        "label": "Small samples:",
+        "text": "The focused benchmark sets contain 40 to 66 messages."
+      },
+      {
+        "label": "Not real-world accuracy:",
+        "text": "Results show heuristic coverage on synthetic data, not real-world telecom accuracy or scam prevalence."
+      },
+      {
+        "label": "Dev-only tuning:",
+        "text": "Rules were tuned on Dev; Probe and Test were not used to tune rules or thresholds."
+      }
+    ],
+    "provenanceTitle": "Test run provenance",
+    "provenance": "On 2026-11-01 at about 14:04, the frozen test set was run once during development while adding an evaluation-runner guard. No detection rules or thresholds changed afterwards. That unmodified run is reported as the test benchmark; the evaluation file remains frozen and read-only.",
+    "limitationsTitle": "Known limitations",
+    "limitations": [
+      {
+        "label": "Hindi scam detection rules are not implemented:",
+        "text": "Devanagari messages do not yet have dedicated detection keywords."
+      },
+      {
+        "label": "Keyword-free paraphrases may be missed:",
+        "text": "Scams without known scam terminology can evade deterministic matching."
+      },
+      {
+        "label": "A single weak signal receives Caution:",
+        "text": "An isolated urgency or fee request is classified as Caution rather than Suspicious."
+      },
+      {
+        "label": "Some genuine messages may receive Caution:",
+        "text": "Benign messages containing words such as fee or refund can trigger warnings; the LOOSE test false-warning rate is 23.3%."
+      },
+      {
+        "label": "Link-only phishing receives Caution:",
+        "text": "External reputation lookups are disabled, so link-only risks cannot be confirmed online."
+      }
+    ]
+  },
+  "dynamic": {
+    "actions": {
+      "neverShare": "Never share an OTP, PIN or CVV with anyone.",
+      "useOfficialApp": "Do not click the link. Open your bank's official app/website yourself.",
+      "reportFraud": "Money lost? Call 1930 and report at cybercrime.gov.in.",
+      "reportSender": "Suspicious message/number? Report at sancharsaathi.gov.in/sfc (Chakshu)."
+    },
+    "rules": {
+      "otp": "Rule: Demands OTP, PIN, or CVV credentials",
+      "sensitiveInfo": "Rule: Requests sensitive identity credentials (SIM, Aadhaar, PAN, card numbers)",
+      "urgency": "Rule: Artificial time pressure and coercive urgency markers",
+      "kyc": "Rule: Threat of service cancellation or KYC expiration",
+      "fear": "Rule: Intimidation via account blocking, police, or legal threats",
+      "reward": "Rule: Unsolicited prize, lottery, or cashback claims",
+      "jobFee": "Rule: Advance fee work-from-home tasks or fake job deposits",
+      "impersonation": "Rule: Pretends to represent an official regulatory or law enforcement agency",
+      "loanFee": "Rule: Instant or pre-approved loan requiring advance processing charges",
+      "upiCollect": "Rule: Tricks victim into approving collect requests or entering PIN to receive funds",
+      "advanceFee": "Rule: Advance fee demands for courier, loan, customs, or document clearance",
+      "refund": "Rule: Unsolicited refund, subsidy, or mistaken credit lures requiring user action",
+      "deceptiveLink": "Rule: Link looks suspicious"
+    },
+    "urlHeuristic": "URL heuristic analysis",
+    "urlReputation": "URL reputation",
+    "classifier": "Classifier"
+  }
+}

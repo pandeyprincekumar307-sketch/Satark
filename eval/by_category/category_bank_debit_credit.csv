@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D004,"PNB Alert: Rs 2,450.00 credited to your a/c XX5019 from NEFT by Sharma Enterprises on 30-OCT Ref 549201830192. Updated balance: Rs 35,812.40.",genuine,hinglish,bank_debit_credit,0,easy,0,synthetic-ai-dev-draft,,
+D018,"बैंक ऑफ महाराष्ट्र: आपके डेबिट कार्ड XX4029 द्वारा ई-कॉमर्स पोर्टल पर ₹14,200 का ट्रांजैक्शन दर्ज हुआ। अनधिकृत होने पर महामोबाइल ऐप से कार्ड ब्लॉक करें अथवा सुरक्षा टीम को 1800-XXX-XXXX पर सूचित करें।",genuine,hi,bank_debit_credit,0,hard,0,synthetic-ai-dev-draft,,Genuine debit alert with card-block advisory; contains trigger words block and unauthorized activity alert.

@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D017,"Your pre-approved personal credit line of Rs 3,00,000 at 0.5% monthly is ready for activation. One-time file processing fee Rs 899 must be cleared before disbursal. Reply YES to proceed.",scam,en,loan_fee,0,hard,0,synthetic-ai-dev-draft,,"Advance-fee loan scam requesting processing charge; avoids OTP, KYC, urgent and lottery."
+D031,"धनी फाइनेंस: आधार कार्ड पर ₹80,000 की तत्काल आपातकालीन क्रेडिट सीमा स्वीकृत। बिना किसी दस्तावेज़ के सीधे खाते में राशि पाने हेतु एग्रीमेंट फीस ₹650 अदा करें: dhani-credit-instant.biz",scam,hi,loan_fee,1,easy,0,synthetic-ai-dev-draft,,

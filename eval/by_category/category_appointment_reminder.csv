@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D014,Dr Reddy Clinic: Follow-up consultation Dr. Sunita ke sath 01-Nov ko 3:30 PM par hai. Token 22. Kripya 10 min pehle pahunchein.,genuine,hinglish,appointment_reminder,0,easy,0,synthetic-ai-dev-draft,,
+D020,Fortis Healthcare: Your MRI scan is booked for 31-Oct at 10:00 AM Radiology Wing Counter 5. Please carry your doctor's prescription and previous reports.,genuine,en,appointment_reminder,0,easy,0,synthetic-ai-dev-draft,,

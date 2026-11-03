@@ -1,0 +1,55 @@
+.reference-app {
+  --ui-font: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+  --data-font: 'JetBrains Mono', 'Noto Sans Devanagari', monospace;
+  font-family: var(--ui-font);
+  font-size: 14px;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+html[lang='hi'] .reference-app {
+  --ui-font: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --data-font: 'Noto Sans Devanagari', 'JetBrains Mono', monospace;
+}
+.reference-app :is(.font-sans, .font-display, .font-body-sm, .font-body-md, .font-label-sm, .font-label-md, .font-label-lg, .font-headline-sm, .font-headline-md) {
+  font-family: var(--ui-font);
+}
+.reference-app :is(h1, h2, h3) { font-family: var(--ui-font); font-weight: 600; line-height: 1.45; letter-spacing: -.015em; white-space: normal; }
+.reference-app :is(p, li) { line-height: 1.7; }
+.reference-app .font-mono { font-family: var(--data-font); font-variant-numeric: tabular-nums; }
+.reference-app :is(button, label, nav, .language-selector, .dossier-breadcrumb) { font-family: var(--ui-font); letter-spacing: normal; }
+.reference-app :is(button, label) { line-height: 1.5; }
+.reference-app :is(.text-body-sm, .text-label-sm) { font-size: 12px; line-height: 1.6; }
+.reference-app :is(.text-body-md, .text-label-md) { font-size: 14px; line-height: 1.6; }
+.reference-app .text-label-lg { font-size: 14px; line-height: 1.5; }
+.reference-app .text-headline-sm { font-size: 16px; line-height: 1.5; }
+.reference-app .text-headline-md { font-size: 20px; line-height: 1.45; }
+.reference-app .language-selector { display: inline-flex; align-items: center; flex-wrap: nowrap; gap: 4px; padding: 4px; border-radius: 8px; flex-shrink: 0; }
+.reference-app .language-option { display: inline-flex; align-items: center; justify-content: center; min-height: 30px; padding: 4px 9px; font-size: 12px; line-height: 1.5; font-weight: 500; }
+.reference-app .language-option.is-selected { font-weight: 600; }
+.reference-app .dossier-toolbar { border-radius: 10px; }
+.reference-app :is(.dossier-toolbar-row, .dossier-navigation, .dossier-actions) { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; min-width: 0; }
+.reference-app .dossier-toolbar-row { justify-content: space-between; row-gap: 16px; }
+.reference-app .dossier-navigation { flex: 1 1 440px; }
+.reference-app .dossier-actions { flex: 0 1 auto; gap: 8px; }
+.reference-app .dossier-breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; line-height: 1.7; overflow-wrap: anywhere; }
+.reference-app .dossier-breadcrumb > span { min-width: 0; }
+.reference-app .dossier-breadcrumb > span:last-child { font-size: 11px; letter-spacing: normal; text-transform: none; white-space: nowrap; }
+.reference-app .dossier-toolbar button:not(.language-option) { min-height: 36px; padding: 8px 12px; font-size: 13px; line-height: 1.5; gap: 8px; text-transform: none; letter-spacing: normal; border-radius: 6px; }
+.reference-app .dossier-actions > button > span:not(.material-symbols-outlined) { display: inline; }
+.reference-app :is(#message-content, #url-target, #fir-dossier-text) { line-height: 1.75; }
+.reference-app > div > header > div:first-child > .h-16 { height: auto; min-height: 64px; padding-top: 8px; padding-bottom: 8px; }
+.reference-app > div > header nav { min-width: 0; }
+.reference-app > div > header nav a { font-family: var(--ui-font); line-height: 1.6; }
+html[lang='hi'] .reference-app :is(h1, h2, h3, button, nav, .dossier-breadcrumb) { letter-spacing: normal; line-height: 1.75; }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .reference-app > div > header > div:first-child > .h-16 { flex-wrap: wrap; row-gap: 8px; }
+  .reference-app > div > header nav { display: flex; order: 3; flex-basis: 100%; flex-wrap: wrap; }
+  .reference-app > div > header > div:first-child > .h-16 > div:first-child { flex: 1; }
+}
+@media (max-width: 767px) {
+  .reference-app .dossier-navigation { flex-basis: 100%; align-items: flex-start; }
+  .reference-app .dossier-breadcrumb { flex-basis: 100%; }
+  .reference-app .dossier-actions { width: 100%; }
+  .reference-app :is(#message-content, #url-target) { font-size: 16px; }
+}

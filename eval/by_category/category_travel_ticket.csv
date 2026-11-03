@@ -1,0 +1,3 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D036,Yatra.com: Flight booking confirmed! SpiceJet SG-419 Mumbai to Kolkata 01-Nov departure 06:45 terminal T1. E-ticket download: yatra.com/bookings.,genuine,hinglish,travel_ticket,1,easy,0,synthetic-ai-dev-draft,,
+D042,"इंडिगो: उड़ान 6E-512 दिल्ली से गोवा, 03-नवंबर, प्रस्थान 08:30, टर्मिनल 1D, गेट 8। वेब चेक-इन पूर्ण। बोर्डिंग 07:50 से।",genuine,hi,travel_ticket,0,easy,0,synthetic-ai-dev-draft,,

@@ -1,0 +1,2 @@
+id,text,label,language,category,has_url,difficulty,ambiguous,source,reviewed_by,notes
+D016,Delhivery update: Parcel DL4920182 aaj deliver hoga 2-5 PM ke beech. Delivery boy aapko call karega aur door pe OTP verification hoga. OTP kisi aur ko mat batana.,genuine,hinglish,delivery_update,0,hard,0,synthetic-ai-dev-draft,,Real delivery notification mentioning OTP verification at doorstep; contains trigger word OTP.
