@@ -1,15 +1,152 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Satark helps identify scam red flags in SMS, WhatsApp, and banking messages with transparent explanations." />
-    <meta name="theme-color" content="#18181b" />
-    <title>SATARK — Explainable Scam Detection</title>
-    <link rel="icon" type="image/png" href="/satark-logo.png" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satark — Explainable Civic Scan</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:Arial,sans-serif;background:#f2f4f7;margin:0;padding:16px;color:#1a1a1a}
+  .container{max-width:750px;margin:auto;background:#fff;padding:24px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+  h1{font-size:26px;text-align:center;margin:0}
+  .subtitle{text-align:center;color:#666;font-size:14px;margin:8px 0 20px}
+  .label{font-weight:bold;font-size:14px}
+  .presets{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  .preset-btn{background:#eef2ff;border:1px solid #c7d2fe;padding:10px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+  .preset-btn.active{background:#2563eb;color:#fff;border-color:#2563eb}
+  textarea{width:100%;min-height:130px;padding:14px;border:1px solid #ddd;border-radius:12px;font-size:16px;margin-top:10px;resize:vertical}
+  .main-btn{width:100%;background:#2563eb;color:#fff;border:none;padding:16px;font-size:18px;font-weight:bold;border-radius:12px;margin-top:14px;cursor:pointer}
+  .main-btn:disabled{opacity:.6}
+  .hint{text-align:center;color:#888;font-size:13px;margin-top:8px}
+  #result{display:none;margin-top:20px;padding:18px;border-radius:12px;background:#fff7ed;border:1px solid #fed7aa}
+  #result.safe{background:#f0fdf4;border-color:#bbf7d0}
+  #result.danger{background:#fef2f2;border-color:#fecaca}
+  .verdict{font-size:22px;font-weight:bold}
+  .score{font-size:15px;margin:6px 0}
+  .rules{margin:12px 0;padding-left:18px}
+  .rules li{margin-bottom:8px;font-size:15px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .actions a,.actions button{flex:1;min-width:140px;text-align:center;text-decoration:none;background:#111827;color:#fff;padding:12px;border-radius:10px;border:none;cursor:pointer;font-size:14px;font-weight:bold}
+  .actions a.green{background:#16a34a}
+  .error{display:none;margin-top:16px;padding:14px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-size:14px}
+  @media(max-width:600px){
+    body{padding:8px}
+    .container{padding:16px;border-radius:12px}
+    h1{font-size:22px}
+    .main-btn{font-size:17px;padding:14px}
+    .actions a,.actions button{min-width:100%}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🛡️ Satark</h1>
+  <p class="subtitle">Explainable Civic Scan — Pehle jaano, phir bharosa karo</p>
+
+  <div class="label">Kya check karna hai?</div>
+  <div class="presets">
+    <button class="preset-btn" onclick="setPreset(this,'Bank KYC Phishing')">Bank KYC Phishing</button>
+    <button class="preset-btn" onclick="setPreset(this,'Job / Lottery Scam')">Job / Lottery Scam</button>
+    <button class="preset-btn" onclick="setPreset(this,'Fake Link / APK')">Fake Link / APK</button>
+    <button class="preset-btn" onclick="setPreset(this,'UPI Fraud')">UPI Fraud</button>
+  </div>
+
+  <div class="label">Message / Link yahan paste karo:</div>
+  <textarea id="text" placeholder="Jaise: Aapka bank account block ho jayega, turant is link par KYC update karein..."></textarea>
+
+  <button class="main-btn" id="checkBtn" onclick="checkNow()">INSPECT RED FLAGS →</button>
+  <div class="hint">Tumhara message server par save nahi hota. Sirf check ke liye bheja jata hai.</div>
+
+  <div id="error" class="error"></div>
+
+  <div id="result">
+    <div class="verdict" id="verdictText">VERDICT: -</div>
+    <div class="score" id="scoreText"></div>
+    <div style="font-weight:bold;margin-top:10px">Kyun laga ye?</div>
+    <ul class="rules" id="rulesList"></ul>
+    <div class="actions">
+      <a class="green" href="tel:1930">📞 Dial 1930 Cyber Helpline</a>
+      <a href="https://www.sancharsaathi.gov.in/sfc/" target="_blank">Report on Chakshu (DoT)</a>
+      <button onclick="copyDossier()">Copy FIR Dossier</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // 👇 YAHAN APNA SERVER URL DALO - bas ye 1 line
+  const API_URL = "https://satark-server.onrender.com";
+
+  let lastResult = null;
+
+  function setPreset(btn, type){
+    document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const samples = {
+      "Bank KYC Phishing": "Dear Customer, aapka Bank KYC expire ho gaya hai. Account block hone se bachane ke liye turant is link par KYC update karein: http://bank-kyc-update.xyz",
+      "Job / Lottery Scam": "Congratulations! Aapne 25 Lakh ki lottery jeeti hai. Prize paane ke liye 5000 Rs processing fee is UPI par bhejein.",
+      "Fake Link / APK": "Aapka parcel ruka hua hai. Tracking ke liye ye APK download karein: http://parcel-track.apk",
+      "UPI Fraud": "Main bank se bol raha hoon, aapke account me galti se 10000 aa gaye hain. Wapas karne ke liye is link par click karke PIN daalein."
+    };
+    document.getElementById('text').value = samples[type] || "";
+  }
+
+  async function checkNow(){
+    const text = document.getElementById('text').value.trim();
+    const btn = document.getElementById('checkBtn');
+    const errBox = document.getElementById('error');
+    errBox.style.display = 'none';
+    if(!text){ errBox.innerText = "Pehle koi message ya link paste karo."; errBox.style.display='block'; return; }
+
+    btn.disabled = true; btn.innerText = "Checking... (Server jaag raha ho to 30 sec lag sakta hai)";
+
+    try{
+      const res = await fetch(API_URL + "/analyze", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({ text: text })
+      });
+      if(!res.ok) throw new Error("Server error: " + res.status);
+      const data = await res.json();
+      lastResult = data;
+      showResult(data, text);
+    }catch(e){
+      errBox.innerText = "Could not reach server. 30 second ruk kar dobara try karo. Server soya hua ho sakta hai. (" + e.message + ")";
+      errBox.style.display='block';
+    } finally {
+      btn.disabled = false; btn.innerText = "INSPECT RED FLAGS →";
+    }
+  }
+
+  function showResult(data, text){
+    const box = document.getElementById('result');
+    box.style.display = 'block';
+    const verdict = (data.verdict || data.label || "SUSPICIOUS").toUpperCase();
+    const score = data.score ?? data.threat_score ?? data.points ?? "-";
+    const rules = data.rules || data.reasons || data.explanations || [];
+    document.getElementById('verdictText').innerText = "VERDICT: " + verdict;
+    document.getElementById('scoreText').innerText = "THREAT SCORE: " + score + " points | " + rules.length + " rules triggered";
+    const list = document.getElementById('rulesList');
+    list.innerHTML = "";
+    if(rules.length === 0){
+      list.innerHTML = "<li>Is message me koi clear red flag nahi mila, phir bhi link par click karne se pehle socho.</li>";
+    } else {
+      rules.forEach(r=>{
+        const li = document.createElement('li');
+        li.innerText = typeof r === 'string' ? r : (r.title || r.name || r.rule || JSON.stringify(r)) + (r.reason ? " — " + r.reason : "");
+        list.appendChild(li);
+      });
+    }
+    box.className = "";
+    if(verdict.includes("SAFE")) box.classList.add("safe");
+    else if(verdict.includes("SUSPICIOUS") || verdict.includes("HIGH") || verdict.includes("DANGER") || verdict.includes("FRAUD")) box.classList.add("danger");
+    box.scrollIntoView({behavior:"smooth"});
+  }
+
+  function copyDossier(){
+    if(!lastResult){ alert("Pehle INSPECT dabao"); return; }
+    const txt = "SATARK FIR DOSSIER\nText: " + document.getElementById('text').value + "\nResult: " + JSON.stringify(lastResult, null, 2);
+    navigator.clipboard.writeText(txt).then(()=>alert("FIR Dossier copy ho gaya!"));
+  }
+</script>
+</body>
 </html>
