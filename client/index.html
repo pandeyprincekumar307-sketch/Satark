@@ -1,70 +1,15 @@
 <!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Satark — Explainable Civic Scan</title>
-<style>
-  body{font-family:Arial;background:#f5f5f5;padding:20px}
-  .box{max-width:700px;margin:auto;background:#fff;padding:20px;border-radius:12px}
-  h1{text-align:center}
-  textarea{width:100%;height:120px;padding:12px;font-size:16px;border-radius:8px;border:1px solid #ccc}
-  button{width:100%;padding:14px;font-size:18px;font-weight:bold;background:#2563eb;color:#fff;border:none;border-radius:8px;margin-top:12px;cursor:pointer}
-  #result{margin-top:20px;padding:15px;border:1px solid #ddd;border-radius:8px;display:none}
-</style>
-</head>
-<body>
-<div class="box">
-  <h1>🛡️ Satark</h1>
-  <p style="text-align:center">Explainable Civic Scan</p>
-
-  <button onclick="fillText('Bank KYC Phishing')">Bank KYC Phishing</button>
-  <br><br>
-
-  <textarea id="text" placeholder="Message yahan paste karo...">Aapka bank account block ho jayega, turant KYC update karein: http://bank-kyc-update.xyz</textarea>
-
-  <button id="checkBtn">INSPECT RED FLAGS</button>
-
-  <div id="result"></div>
-  <div id="error" style="color:red;margin-top:10px"></div>
-
-  <p style="text-align:center;margin-top:15px">
-    <a href="tel:1930">Dial 1930 Cyber Helpline</a> |
-    <a href="https://www.sancharsaathi.gov.in/sfc/" target="_blank">Report on Chakshu</a>
-  </p>
-</div>
-
-<script>
-  const API_URL = "https://satark-sserver.onrender.com";
-
-  function fillText(t){
-    document.getElementById('text').value = "Dear Customer, aapka Bank KYC expire ho gaya hai. Account block hone se bachane ke liye turant is link par KYC update karein: http://bank-kyc-update.xyz";
-  }
-
-  document.getElementById('checkBtn').addEventListener('click', async function(){
-    alert("Button dab gaya! Ab server se baat ho rahi hai...");
-    const text = document.getElementById('text').value;
-    const btn = document.getElementById('checkBtn');
-    const err = document.getElementById('error');
-    err.innerText = "";
-    btn.innerText = "Checking...";
-    try{
-      const res = await fetch(API_URL + "/analyze", {
-        method: "POST",
-        headers: {"Content-Type":"application/json"},
-        body: JSON.stringify({ text: text })
-      });
-      const data = await res.json();
-      const r = document.getElementById('result');
-      r.style.display = "block";
-      r.innerHTML = "<h2>VERDICT: " + (data.verdict || data.label || "SUSPICIOUS") + "</h2>" +
-        "<p>THREAT SCORE: " + (data.score ?? data.threat_score ?? data.points ?? "-") + "</p>" +
-        "<pre>" + JSON.stringify(data, null, 2) + "</pre>";
-    }catch(e){
-      err.innerText = "Could not reach server: " + e.message + " - 30 sec ruk kar dobara try karo.";
-    }
-    btn.innerText = "INSPECT RED FLAGS";
-  });
-</script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Satark helps identify scam red flags in SMS, WhatsApp, and banking messages with transparent explanations." />
+    <meta name="theme-color" content="#18181b" />
+    <title>SATARK — Explainable Scam Detection</title>
+    <link rel="icon" type="image/png" href="/satark-logo.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
